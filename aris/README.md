@@ -1,0 +1,2 @@
+# Research workflow
+Codex followed ARIS project skills at upstream commit cc50a8d9471dc39dbda1c6487ffcb65deeda3e96 (https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep). The experiment plan preceded training. Baseline analysis and paper planning followed the runs. The area penalty was designed by the executor. The evidence pre-check verifies five source values only. Independent review is pending. The plan includes optional runs and is not a completion log.

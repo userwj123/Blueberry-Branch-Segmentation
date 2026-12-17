@@ -1,0 +1,98 @@
+{
+  "rgb": {
+    "annotated_frames": 95,
+    "area": 0.8975219488608672,
+    "blank_frames": 0,
+    "near_full_frames": 35,
+    "unknown_frame_area": 0.8951913339120371,
+    "recall": 0.9113268369506373,
+    "recall_top1": 0.025825581967616515,
+    "recall_top3": 0.0654067621438063,
+    "recall_top5": 0.1010138294207392,
+    "recall_top10": 0.17990550716078546
+  },
+  "rgb_topology": {
+    "annotated_frames": 95,
+    "area": 0.9229191413864524,
+    "blank_frames": 0,
+    "near_full_frames": 95,
+    "unknown_frame_area": 0.9215241025425627,
+    "recall": 0.9320709680594518,
+    "recall_top1": 0.03368768148038782,
+    "recall_top3": 0.08212756533293962,
+    "recall_top5": 0.1238003838771593,
+    "recall_top10": 0.21032038978296175
+  },
+  "fruit_guided": {
+    "annotated_frames": 95,
+    "area": 0.9617190355445907,
+    "blank_frames": 0,
+    "near_full_frames": 95,
+    "unknown_frame_area": 0.9649187131309739,
+    "recall": 0.947955115901373,
+    "recall_top1": 0.012377577636694718,
+    "recall_top3": 0.0380062995226143,
+    "recall_top5": 0.06300752989812491,
+    "recall_top10": 0.12799596436832522
+  },
+  "fruit_guided_topology": {
+    "annotated_frames": 95,
+    "area": 0.9548271313048247,
+    "blank_frames": 0,
+    "near_full_frames": 95,
+    "unknown_frame_area": 0.9562256151060334,
+    "recall": 0.9490009350853881,
+    "recall_top1": 0.011934642452876619,
+    "recall_top3": 0.03799399576750824,
+    "recall_top5": 0.06326590875535214,
+    "recall_top10": 0.12756533293961317
+  },
+  "rgb_area": {
+    "annotated_frames": 95,
+    "area": 0.016260907803362576,
+    "blank_frames": 0,
+    "near_full_frames": 0,
+    "unknown_frame_area": 0.016939334117383513,
+    "recall": 0.06480387814360943,
+    "recall_top1": 0.04327230670800728,
+    "recall_top3": 0.11432649244549437,
+    "recall_top5": 0.1708253358925144,
+    "recall_top10": 0.27895073576455537
+  },
+  "guided_area": {
+    "annotated_frames": 95,
+    "area": 0.024079023513645225,
+    "blank_frames": 0,
+    "near_full_frames": 0,
+    "unknown_frame_area": 0.02035642781137993,
+    "recall": 0.1361041389832177,
+    "recall_top1": 0.06752300802204833,
+    "recall_top3": 0.15549485703036567,
+    "recall_top5": 0.22873911117673112,
+    "recall_top10": 0.3655322604458881
+  },
+  "rgb_area_structure": {
+    "annotated_frames": 95,
+    "area": 0.029276601334064328,
+    "blank_frames": 0,
+    "near_full_frames": 0,
+    "unknown_frame_area": 0.024564280447281962,
+    "recall": 0.1149047689354791,
+    "recall_top1": 0.042435651360795315,
+    "recall_top3": 0.11173040011811605,
+    "recall_top5": 0.1726585954033171,
+    "recall_top10": 0.29111914956444707
+  },
+  "guided_area_structure": {
+    "annotated_frames": 95,
+    "area": 0.019966705500730993,
+    "blank_frames": 0,
+    "near_full_frames": 0,
+    "unknown_frame_area": 0.01770880002986858,
+    "recall": 0.12177026428465967,
+    "recall_top1": 0.0650499532457306,
+    "recall_top3": 0.1563192086224716,
+    "recall_top5": 0.21649687484620306,
+    "recall_top10": 0.34482504060239183
+  }
+}

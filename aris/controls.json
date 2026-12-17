@@ -1,0 +1,50 @@
+{
+  "all_pixels": {
+    "positive_pixels": 81276,
+    "negative_pixels": 32043,
+    "scored_fraction": 0.01078587582236842,
+    "partial_dice": 0.83533492638557,
+    "positive_recall": 1.0,
+    "area_fraction": 1.0
+  },
+  "oracle_exclude_fruit_interior": {
+    "positive_pixels": 81276,
+    "negative_pixels": 32043,
+    "scored_fraction": 0.01078587582236842,
+    "partial_dice": 0.9987866095900958,
+    "positive_recall": 0.9975761602441064,
+    "area_fraction": 0.996931347465887
+  },
+  "dark_ridge_top_1": {
+    "positive_pixels": 81276,
+    "negative_pixels": 32043,
+    "scored_fraction": 0.01078587582236842,
+    "partial_dice": 0.005132215650813823,
+    "positive_recall": 0.0025837885722722574,
+    "area_fraction": 0.01000072337962963
+  },
+  "dark_ridge_top_3": {
+    "positive_pixels": 81276,
+    "negative_pixels": 32043,
+    "scored_fraction": 0.01078587582236842,
+    "partial_dice": 0.022023250776229332,
+    "positive_recall": 0.011257935922043407,
+    "area_fraction": 0.030002170138888888
+  },
+  "dark_ridge_top_5": {
+    "positive_pixels": 81276,
+    "negative_pixels": 32043,
+    "scored_fraction": 0.01078587582236842,
+    "partial_dice": 0.04593877189877898,
+    "positive_recall": 0.023955411191495645,
+    "area_fraction": 0.05000361689814815
+  },
+  "dark_ridge_top_10": {
+    "positive_pixels": 81276,
+    "negative_pixels": 32043,
+    "scored_fraction": 0.01078587582236842,
+    "partial_dice": 0.1136516025211211,
+    "positive_recall": 0.06256459471430681,
+    "area_fraction": 0.09999819155092593
+  }
+}
