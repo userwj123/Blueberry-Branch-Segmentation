@@ -1,0 +1,43 @@
+{
+  "selected_weight": 0.25,
+  "validation_candidates": [
+    {
+      "weight": 0.1,
+      "validation": {
+        "tp": 76418,
+        "fp": 4711,
+        "fn": 4858,
+        "iou": 0.8887157360996429,
+        "dice": 0.9410794002647702
+      }
+    },
+    {
+      "weight": 0.5,
+      "validation": {
+        "tp": 77231,
+        "fp": 5716,
+        "fn": 4045,
+        "iou": 0.887794279933787,
+        "dice": 0.9405625277823447
+      }
+    },
+    {
+      "weight": 0.25,
+      "validation": {
+        "tp": 77131,
+        "fp": 5500,
+        "fn": 4145,
+        "iou": 0.8888517562459666,
+        "dice": 0.9411556553411385
+      }
+    }
+  ],
+  "test": {
+    "tp": 69828,
+    "fp": 6193,
+    "fn": 8927,
+    "iou": 0.8220087582991948,
+    "dice": 0.9023104357264692
+  },
+  "scope": "Confirmed branch and fruit-interior pixels only"
+}

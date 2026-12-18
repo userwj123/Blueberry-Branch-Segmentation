@@ -1,0 +1,20 @@
+\section{Results}
+\input{sections/tables}
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/validation_recall.pdf}
+\caption{Validation recall against increasing pixel budgets on the 95 confirmed frames. The dashed line is the expected recall under random ranking. The curves illustrate the response-map ranking under partial labels.}
+\label{fig:budget}
+\end{figure}
+
+\paragraph{Supervision and area.}
+Table~\ref{tab:matched} compares the DeepLabV3 models trained at width 384. The partial RGB baseline predicts 80.49\% of the held-out image area above threshold 0.5 and recovers 7.47\% of marked pixels when restricted to a 5\% budget. The full-background proxy raises the latter to 14.17\% and reduces thresholded area to 27.60\%. Training with partial supervision and an area penalty raises held-out recall at the same budget to 15.93\%, with 1.87\% of pixels above threshold. Thresholded polygon Dice reaches 3.30\%, indicating that concentrated predictions still have limited overlap with marked branches.
+
+\paragraph{Fruit guidance and structure.}
+At width 384, fruit guidance raises validation $R_5$ from 17.08\% to 22.87\% under the area penalty. Held-out $R_5$ falls from 15.93\% to 14.78\%. In the exploratory area sweep, adding skeleton recall gives validation $R_5$ of 17.27\% for RGB and 21.65\% for guided input. On the held-out video these values are 13.63\% and 15.18\%, respectively. The change from adding the skeleton term therefore depends on the input condition. The initial restricted test Dice scores were about 90\% across four model variants, while their validation $R_5$ ranged from 6.30\% to 12.38\%. Figure~\ref{fig:budget} visualizes how validation recall changes with the area budget.
+
+\paragraph{Training resolution and seed.}
+Table~\ref{tab:seeds} reports three paired width-640 runs. Guided input raises the mean validation $R_5$ from 19.90\% to 23.23\% and the mean held-out $R_5$ from 13.08\% to 14.78\%. Two seeds improve on the held-out video and one decreases. The average held-out gain is 1.70 percentage points. These are paired training repetitions on one held-out video and provide a measure of seed sensitivity on that video.
+
+\paragraph{Architecture control.}
+The compact U-Net ranks marked branch pixels higher than the DeepLabV3 configurations we tested. At a 5\% budget on the held-out video, its RGB and guided variants reach 32.69\% and 32.82\% (Table~\ref{tab:unet}). The small difference in this pair provides limited support for an additional fruit-guidance benefit. Both variants yield empty binary masks at 0.5 on validation and test. Under this protocol, their ranking advantage does not carry over to thresholded segmentation.

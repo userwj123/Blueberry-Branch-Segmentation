@@ -2,10 +2,13 @@
 
 Course research on locating annotated fruit-bearing branches under partial supervision. The study uses 550 greenhouse frames from five videos. Only branches with identifiable fruit connections were annotated. The 108 frames without confirmed branches contribute no branch supervision.
 
-## Validation findings
-At a fixed 5% image-area budget, the RGB model with an area penalty recovers 17.08% of marked branch pixels. The corresponding fruit-guided model recovers 22.87%. Adding skeleton recall gives 21.65%. These are pooled exploratory measurements on 95 annotated frames from one validation video. The other 31 frames have unknown branch labels. See [aggregate results](results/summary.json).
+## Paper and results
 
-Predicting every pixel as branch yields 83.53% restricted Dice because the negative region contains only eroded fruit interiors. Use fixed-area recall and full-frame inspection alongside restricted scores. Full-image precision remains unknown.
+[English course paper](paper/Blueberry_Branch_Segmentation_Course_Paper.pdf) formatted with the CVPR 2026 author kit. The [LaTeX source](paper/) builds with Tectonic or latexmk.
+
+At a fixed 5% image-area budget on the held-out recording, matched DeepLabV3 partial RGB, full-background RGB, and partial RGB with the area penalty recover 7.47%, 14.17%, and 15.93% of marked pixels, respectively. Fruit guidance at width 384 gives 14.78%. Guided U-Net reaches 32.82% at the same budget and outputs an empty mask at threshold 0.5. These statistics cover 134 annotated frames from one held-out video.
+
+Predicting every pixel as branch yields 83.53% restricted validation Dice because the only labeled negatives are eroded fruit interiors. Fixed-area recall measures how many marked pixels a candidate region recovers. Browse the [final aggregate results](results/final/) and [exploratory results](results/summary.json).
 
 ## Running the experiments
 Use Python 3.12 on Linux and install requirements.txt. Supply your own data and a torchvision DeepLabV3 MobileNetV3 Large checkpoint. The private images, annotations and weights are excluded. Exact retraining requires access to the original data. A fresh checkout supports inspection of the aggregate results and ARIS records.
@@ -34,4 +37,24 @@ python src/check_area.py
 
 The initial runs select by restricted validation Dice. Area and local trials retain epoch 20. The local trials add weak negatives at 4–12 pixels from annotated branches at width 384, scaled for training width. Evaluation uses 384 × 288. The optional nnU-Net control requires nnunetv2 2.6.2 and an NVIDIA GPU. Its setup is hardware-specific.
 
-See [ARIS workflow](aris/README.md). The manuscript is in progress.
+### Final comparisons
+
+From the repository root, after the initial runs above:
+
+```bash
+for folder in full_01 native_01 unet_01 heldout_01; do
+  mkdir "$folder"
+  ln -s ../data ../manifest_portable.json "$folder/"
+done
+(cd full_01 && python -u ../src/full_control.py)
+for seed in 42 43 44; do
+  (cd native_01 && TRIAL_SEED="$seed" python -u ../src/native_trial.py)
+done
+(cd unet_01 && BRANCH_DEVICE=cpu python -u ../src/unet_control.py)
+(cd heldout_01 && python -u ../src/heldout.py)
+BRANCH_DEVICE=cpu python -u src/unet_heldout.py
+```
+
+The evaluation scripts require the corresponding trained checkpoints. The U-Net reference run uses CPU. Compile the paper from the paper directory with Tectonic or latexmk. The figure script rebuilds the vector plot from the aggregate JSON using ReportLab.
+
+See the [ARIS workflow record](aris/README.md).

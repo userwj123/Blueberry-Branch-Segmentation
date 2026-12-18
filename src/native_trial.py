@@ -61,9 +61,7 @@ def prepare(local=False):
 
 def model():
     net = deeplabv3_mobilenet_v3_large(weights=None, weights_backbone=None, num_classes=2)
-    weight = Path(os.environ['BRANCH_WEIGHTS'])
-    if not weight.is_file():
-        raise FileNotFoundError(weight)
+    weight = Path(os.environ.get('BRANCH_WEIGHTS', 'weights/deeplabv3_mobilenet_v3_large-fc3c493d.pth'))
     if weight.exists():
         source = torch.load(weight, map_location='cpu', weights_only=True)
         net.load_state_dict({k:v for k,v in source.items() if k in net.state_dict() and v.shape == net.state_dict()[k].shape}, strict=False)

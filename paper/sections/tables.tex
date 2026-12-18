@@ -1,0 +1,30 @@
+\begin{table*}[t]\centering\small
+\caption{DeepLabV3 at training width 384. $R_5$ and $R_{10}$ are recall at 5 and 10 percent area budgets. D, I, S and A denote polygon Dice, polygon IoU, skeleton F1 and predicted area. Values are percentages. Dashes indicate that a matched validation value is not in this comparison export.}\label{tab:matched}
+\begin{tabular}{lrrrrrrrrr}\toprule
+& \multicolumn{3}{c}{Validation} & \multicolumn{6}{c}{Held-out test} \\ \cmidrule(lr){2-4}\cmidrule(lr){5-10} Variant & $R_5$ & $R_{10}$ & D & $R_5$ & $R_{10}$ & D & I & S & A \\ \midrule
+Partial RGB & 11.98 & 20.96 & 1.66 & 7.47 & 14.42 & 1.03 & 0.52 & 1.65 & 80.49 \\
+Full-background RGB & 13.59 & 25.67 & 3.09 & 14.17 & 24.03 & 1.92 & 0.97 & 2.91 & 27.60 \\
+Partial RGB + area & 17.08 & 27.90 & 4.18 & 15.93 & 26.68 & 3.30 & 1.68 & 4.06 & 1.87 \\
+Fruit guidance + area & 22.87 & 36.55 & 6.62 & 14.78 & 25.89 & 2.98 & 1.51 & 3.35 & 2.63 \\
+RGB + area + skeleton & 17.27 & 29.11 & -- & 13.63 & 22.74 & 2.98 & 1.51 & 3.80 & 3.12 \\
+Fruit guidance + area + skeleton & 21.65 & 34.48 & -- & 15.18 & 26.01 & 2.89 & 1.47 & 3.59 & 2.31 \\
+\bottomrule\end{tabular}\end{table*}
+\begin{table*}[t]\centering\small
+\caption{Area-regularized DeepLabV3 trained at width 640. Reported metrics use the same evaluation grid as Table~
+ef{tab:matched}. All values are percentages.}\label{tab:seeds}
+\begin{tabular}{llrrrrrr}\toprule
+Seed & Input & Val $R_5$ & Val $R_{10}$ & Test $R_5$ & Test $R_{10}$ & Test D & Test A \\ \midrule
+42 & RGB & 21.95 & 35.07 & 13.10 & 23.32 & 2.65 & 3.48 \\
+42 & Guided & 23.86 & 39.07 & 16.61 & 27.24 & 3.50 & 3.42 \\
+43 & RGB & 20.40 & 33.04 & 14.78 & 24.82 & 3.30 & 2.88 \\
+43 & Guided & 24.06 & 37.32 & 14.39 & 24.06 & 2.91 & 3.92 \\
+44 & RGB & 17.34 & 27.57 & 11.36 & 20.32 & 2.49 & 1.83 \\
+44 & Guided & 21.76 & 36.61 & 13.33 & 23.58 & 2.67 & 2.49 \\
+\bottomrule\end{tabular}\end{table*}
+\begin{table*}[t]\centering\small
+\caption{Area-regularized U-Net trained at width 384. All metrics are percentages. Both U-Net models produced empty masks on validation and test at threshold 0.5.}\label{tab:unet}
+\begin{tabular}{lrrrrrr}\toprule
+Input & Val $R_5$ & Val $R_{10}$ & Test $R_5$ & Test $R_{10}$ & Test D & Test A \\ \midrule
+RGB & 36.35 & 52.95 & 32.69 & 47.75 & 0.00 & 0.00 \\
+Guided & 38.10 & 53.53 & 32.82 & 48.34 & 0.00 & 0.00 \\
+\bottomrule\end{tabular}\end{table*}
