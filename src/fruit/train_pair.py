@@ -40,10 +40,12 @@ cut=float(np.percentile(areas,25))
 data=root/'fruit.yaml'
 data.write_text(yaml.safe_dump(dict(path=str(root),train='images/train',val='images/val',test='images/test',names={0:'blueberry'})))
 base=YOLO(previous/'640.pt')
+seed = int(os.environ.get("TRIAL_SEED", "42"))
+epochs = int(os.environ.get("TRIAL_EPOCHS", "5"))
 for name in ('baseline','p2'):
     if name == 'p2':
         import p2_validation
-    init_seeds(42)
+    init_seeds(seed)
     cfg=copy.deepcopy(base.model.yaml)
     if name=='p2':
         cfg['head'][-1:]=[[16,1,'nn.Upsample',[None,2,'nearest']], [[-1,2],1,'Concat',[1]],[-1,2,'C3k2',[256,False]],[[25,16,19,22],1,'Segment',['nc',32,256]]]
@@ -56,7 +58,7 @@ for name in ('baseline','p2'):
     # Pass initialized weights through the trainer's reconstruction step.
     model.save(root/(name+'_init.pt'))
     model=YOLO(root/(name+'_init.pt'))
-    model.train(data=str(data),epochs=5,imgsz=640,batch=2,device='cpu',workers=0,seed=42,optimizer='AdamW',lr0=.001,amp=False,mosaic=0,mixup=0,copy_paste=0,mask_ratio=2,overlap_mask=False,plots=False,project=str(root/'runs'),name=name,max_det=500)
+    model.train(data=str(data),epochs=epochs,imgsz=640,batch=2,device=os.environ.get('TRIAL_DEVICE','cpu'),workers=0,seed=seed,optimizer='AdamW',lr0=.001,amp=False,mosaic=0,mixup=0,copy_paste=0,mask_ratio=2,overlap_mask=False,plots=False,project=str(root/'runs'),name=name,max_det=500)
     model=YOLO(Path(model.trainer.save_dir)/'weights/last.pt')
     tp=fp=fn=small=hit=0
     for img in sorted((root/'images/test').glob('*')):
