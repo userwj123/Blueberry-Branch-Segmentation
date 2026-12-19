@@ -1,0 +1,4 @@
+{
+  "baseline": {"tp": 594, "fp": 239, "fn": 993, "small_gt": 914, "small_hits": 130, "small_area_cut": 92.0},
+  "p2": {"tp": 848, "fp": 633, "fn": 739, "small_gt": 914, "small_hits": 301, "small_area_cut": 92.0}
+}

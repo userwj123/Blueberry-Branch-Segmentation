@@ -11,3 +11,9 @@ The project used the research and paper-writing instructions in [ARIS](https://g
 | Provisional manuscript review | A fresh same-family Codex reviewer checked the manuscript against result files and scoring code. Its feedback led to correcting a table reference, adding the existing skeleton-validation entries and clarifying the evaluation grid and architecture. This is a provisional same-family review. |
 
 The experiment plan includes optional runs. The [results folder](../results/) contains the reported aggregates. No additional model runs were initiated during paper preparation.
+
+## Fruit instance segmentation revision
+
+The chain for this revision was experiment evidence → paper plan → metric table and P2 figure from the archived counts → CVPR LaTeX draft → same-family source review and revisions → compilation and visual proof. The reviewer recomputed the fruit metrics and checked training, validation, and inference differences. Review remains provisional within the same model family. The greenhouse P2 counts were transcribed from the two server result files supplied in the chat.
+
+To rebuild the revision with ReportLab and Tectonic installed, run **bash paper/build.sh python3**. The [fruit experiment instructions](../src/fruit/README.md) and [aggregate counts](../results/fruit/) accompany the paper.

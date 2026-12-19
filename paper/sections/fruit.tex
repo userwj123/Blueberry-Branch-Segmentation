@@ -1,0 +1,37 @@
+\section{Fruit Instance Segmentation}
+\label{sec:fruit}
+Fruit masks support counting and separate adjacent instances in a cluster. We study two interventions at different stages: adding a finer prediction scale during training and changing how overlapping predictions are suppressed at inference. Figure~\ref{fig:overview} shows the scope of these experiments and their relation to the branch study.
+
+\begin{figure*}[t]
+\centering
+\small
+\setlength{\fboxsep}{6pt}
+\begin{tabular}{@{}c@{\quad$\longrightarrow$\quad}c@{\quad$\longrightarrow$\quad}c@{}}
+\fbox{\shortstack{Public benchmark\\100 manual test images}} &
+\fbox{\shortstack{Fruit segmentation\\Checkpoint and NMS comparisons}} &
+\fbox{\shortstack{Instance precision,\\recall and F1}} \\[7pt]
+\fbox{\shortstack{Greenhouse recordings\\Video-grouped splits}} &
+\fbox{\shortstack{Fruit segmentation\\Baseline and stride-4 P2}} &
+\fbox{\shortstack{Small-fruit and\\overall recall}} \\[7pt]
+\fbox{\shortstack{Greenhouse recordings\\Partial branch labels}} &
+\fbox{\shortstack{Branch score maps\\Area penalty and fruit guidance}} &
+\fbox{\shortstack{Budgeted pixel recall\\and polygon overlap}}
+\end{tabular}
+\caption{Study design and output metrics. Branch guidance uses a separate fruit predictor. Public and greenhouse results are evaluated independently.}
+\label{fig:overview}
+\end{figure*}
+
+\subsection{Protocol}
+We use YOLO11n-seg~\cite{ultralytics2024yolo11} for fruit instances. Let $\mathcal M$ be a one-to-one assignment between predicted and annotated masks. Eligible pairs satisfy mask IoU $\geq 0.50$. We first maximize the number of eligible matches, then maximize their total IoU. With matched count $T$, unmatched predictions $U$, and unmatched annotations $V$, precision is $T/(T+U)$, recall is $T/(T+V)$, and F1 is $2T/(2T+U+V)$. Predictions enter the matching stage at confidence $\geq 0.25$. Metrics pool counts across images. We compare checkpoint configurations on 100 manually annotated public \href{https://www.kaggle.com/datasets/zhengkunli3969/blueberry-segmentation-with-segment-anything-model}{BSAIL} test images with 4,604 fruit instances. The 640 and 960 settings use different trained checkpoints and their corresponding inference dimensions, with box NMS at 0.70, a 500-instance cap, and masks decoded on the original image grid.
+
+\subsection{Mask-based suppression}
+Greedy non-maximum suppression (NMS) visits candidates in decreasing confidence order~\cite{bodla2017softnms}. For each candidate, we suppress it when its overlap with an already retained candidate exceeds $\tau$. The box version uses box IoU, while the mask version uses
+\begin{equation}
+ \operatorname{IoU}(M_i,M_j)=\frac{|M_i\cap M_j|}{|M_i\cup M_j|}.
+\end{equation}
+Both use the same candidates and scores from one pass of the 960 checkpoint, retain at most 500 instances per image, and use the existing box threshold $\tau=0.70$ as a common numerical reference. The masks are decoded at image resolution. Box and mask overlaps need not share a calibration scale, so this experiment compares one operating point. The shared-candidate box path matches the same number of fruits as the standard predictor and produces two fewer unmatched predictions. We use the paired box path to measure the effect of changing the overlap rule.
+
+\subsection{A finer prediction scale for small fruit}
+We evaluate a stride-4 P2 branch on the 550 greenhouse frames with the video-grouped split described in Sec.~\ref{sec:data}. The baseline predicts at strides 8, 16 and 32. The P2 variant upsamples the stride-8 neck feature, concatenates an early stride-4 backbone feature and fuses them with a C3k2 block. It passes the four feature levels to the segmentation head, retaining the original three levels. We initialize common backbone and neck layers from the same public 640 checkpoint, and initialize both segmentation heads anew. Both models train for five epochs at image size 640 with batch size two, AdamW, initial learning rate $10^{-3}$ and seed 42. The baseline uses the default validator. For P2 validation we pass the true input dimensions to mask decoding and align predictions to the same stride-4 comparison grid as the target. Held-out evaluation uses final-epoch weights, box NMS at 0.70, and masks at original image resolution for both models.
+
+If $A$ is an instance mask's area on its original image grid, the area at 640 input scale is $A_{640}=A(640/\max(H,W))^2$. The small-fruit cutoff is the training-set 25th percentile, $92$ pixels. The evaluation subset of 914 small test instances is defined by that fixed cutoff. All-frame detection counts are computed over all 149 test frames, including frames without confirmed branch annotations.

@@ -1,0 +1,188 @@
+{
+  "640": {
+    "dataset_audit": {
+      "instances": 4604,
+      "images": 100
+    },
+    "checkpoint": "640.pt",
+    "checkpoint_sha256": "17f49db66cfb1d4a1e466f9dc3d34cddacc12f38f6387ac779b63aa019543bb8",
+    "prediction_settings": {
+      "imgsz": 640,
+      "conf": 0.25,
+      "iou": 0.7,
+      "max_det": 500,
+      "retina_masks": true,
+      "device": "cpu",
+      "half": false,
+      "augment": false,
+      "verbose": false
+    },
+    "matching": "maximum-cardinality then maximum-total-mask-IoU one-to-one assignment",
+    "gt_rasterization": "original image grid, normalized coordinates times width/height, nearest integer, clipped, cv2.fillPoly",
+    "acc_definition": "User-defined fruit success rate TP/(TP+FN), identical to Recall; standard classification accuracy is undefined without instance TN.",
+    "primary": {
+      "confidence_threshold": 0.25,
+      "mask_iou_threshold": 0.5
+    },
+    "totals": [
+      {
+        "tp": 3742,
+        "fp": 1374,
+        "fn": 862,
+        "gt": 4604,
+        "predictions": 5116,
+        "acc_user": 0.812771503040834,
+        "precision": 0.7314308053166536,
+        "recall": 0.812771503040834,
+        "f1": 0.7699588477366255,
+        "instance_jaccard": 0.6259618601538977,
+        "confidence_threshold": 0.25,
+        "mask_iou_threshold": 0.5,
+        "macro_acc_user": 0.7773209208620565,
+        "perfect_images": 1
+      },
+      {
+        "tp": 3197,
+        "fp": 1919,
+        "fn": 1407,
+        "gt": 4604,
+        "predictions": 5116,
+        "acc_user": 0.694396177237185,
+        "precision": 0.6249022673964034,
+        "recall": 0.694396177237185,
+        "f1": 0.6578189300411522,
+        "instance_jaccard": 0.4901119116970719,
+        "confidence_threshold": 0.25,
+        "mask_iou_threshold": 0.75,
+        "macro_acc_user": 0.6670117880014205,
+        "perfect_images": 0
+      },
+      {
+        "tp": 3321,
+        "fp": 482,
+        "fn": 1283,
+        "gt": 4604,
+        "predictions": 3803,
+        "acc_user": 0.7213292788879235,
+        "precision": 0.8732579542466474,
+        "recall": 0.7213292788879235,
+        "f1": 0.7900559057927917,
+        "instance_jaccard": 0.6529689343295321,
+        "confidence_threshold": 0.5,
+        "mask_iou_threshold": 0.5,
+        "macro_acc_user": 0.6905834277903612,
+        "perfect_images": 1
+      },
+      {
+        "tp": 2935,
+        "fp": 868,
+        "fn": 1669,
+        "gt": 4604,
+        "predictions": 3803,
+        "acc_user": 0.6374891398783666,
+        "precision": 0.7717591375230082,
+        "recall": 0.6374891398783666,
+        "f1": 0.6982276674200072,
+        "instance_jaccard": 0.5363669590643275,
+        "confidence_threshold": 0.5,
+        "mask_iou_threshold": 0.75,
+        "macro_acc_user": 0.6126214200186879,
+        "perfect_images": 1
+      }
+    ],
+    "status": "complete"
+  },
+  "960": {
+    "dataset_audit": {
+      "instances": 4604,
+      "images": 100
+    },
+    "checkpoint": "960.pt",
+    "checkpoint_sha256": "111f721ff956d877f458821708b19189ffc22262d7a22706c5ee52a3405d92f9",
+    "prediction_settings": {
+      "imgsz": 960,
+      "conf": 0.25,
+      "iou": 0.7,
+      "max_det": 500,
+      "retina_masks": true,
+      "device": "cpu",
+      "half": false,
+      "augment": false,
+      "verbose": false
+    },
+    "matching": "maximum-cardinality then maximum-total-mask-IoU one-to-one assignment",
+    "gt_rasterization": "original image grid, normalized coordinates times width/height, nearest integer, clipped, cv2.fillPoly",
+    "acc_definition": "User-defined fruit success rate TP/(TP+FN), identical to Recall; standard classification accuracy is undefined without instance TN.",
+    "primary": {
+      "confidence_threshold": 0.25,
+      "mask_iou_threshold": 0.5
+    },
+    "totals": [
+      {
+        "tp": 4009,
+        "fp": 1651,
+        "fn": 595,
+        "gt": 4604,
+        "predictions": 5660,
+        "acc_user": 0.8707645525629887,
+        "precision": 0.708303886925795,
+        "recall": 0.8707645525629887,
+        "f1": 0.7811769290724864,
+        "instance_jaccard": 0.6409272581934452,
+        "confidence_threshold": 0.25,
+        "mask_iou_threshold": 0.5,
+        "macro_acc_user": 0.844383904053347,
+        "perfect_images": 1
+      },
+      {
+        "tp": 3606,
+        "fp": 2054,
+        "fn": 998,
+        "gt": 4604,
+        "predictions": 5660,
+        "acc_user": 0.7832319721980886,
+        "precision": 0.6371024734982332,
+        "recall": 0.7832319721980886,
+        "f1": 0.7026500389711613,
+        "instance_jaccard": 0.5416040853109042,
+        "confidence_threshold": 0.25,
+        "mask_iou_threshold": 0.75,
+        "macro_acc_user": 0.7561974386984519,
+        "perfect_images": 1
+      },
+      {
+        "tp": 3617,
+        "fp": 653,
+        "fn": 987,
+        "gt": 4604,
+        "predictions": 4270,
+        "acc_user": 0.7856211989574283,
+        "precision": 0.847072599531616,
+        "recall": 0.7856211989574283,
+        "f1": 0.8151904439936895,
+        "instance_jaccard": 0.6880350009511128,
+        "confidence_threshold": 0.5,
+        "mask_iou_threshold": 0.5,
+        "macro_acc_user": 0.7559832479233445,
+        "perfect_images": 3
+      },
+      {
+        "tp": 3354,
+        "fp": 916,
+        "fn": 1250,
+        "gt": 4604,
+        "predictions": 4270,
+        "acc_user": 0.7284969591659427,
+        "precision": 0.785480093676815,
+        "recall": 0.7284969591659427,
+        "f1": 0.7559161595672752,
+        "instance_jaccard": 0.6076086956521739,
+        "confidence_threshold": 0.5,
+        "mask_iou_threshold": 0.75,
+        "macro_acc_user": 0.6954036718691624,
+        "perfect_images": 2
+      }
+    ],
+    "status": "complete"
+  }
+}

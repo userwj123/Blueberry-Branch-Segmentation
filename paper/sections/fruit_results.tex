@@ -1,0 +1,29 @@
+\subsection{Fruit results and error trade-offs}
+\begin{table}[t]
+\centering
+\small
+\caption{Fruit instance results. P, R and F1 are percentages. TP is the number of matched instances and FP is the number of unmatched predictions. Each pair is evaluated on a common test set.}
+\label{tab:fruit}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Setting & P & R & F1 & TP & FP\\
+\midrule
+\input{sections/fruit_table}
+\end{tabular}
+\end{table}
+
+\paragraph{Public benchmark.}
+Table~\ref{tab:fruit} shows that the 960 configuration matches 267 additional annotated fruits and raises F1 from 77.00\% to 78.12\%, with lower precision. This is a configuration comparison involving both the checkpoint and the inference size.
+
+\paragraph{Suppression on shared candidates.}
+Mask NMS reduces unmatched predictions from 1,649 to 1,600. It recovers one previously unmatched annotation and loses three previously matched annotations. Precision increases from 70.86\% to 71.46\%, recall decreases from 87.08\% to 87.03\%, and F1 increases from 78.13\% to 78.48\%. The effect is mainly a reduction in unmatched predictions; establishing how many were duplicate fragments would require reviewing the error cases.
+
+\paragraph{Small greenhouse fruit.}
+The baseline recovers 130 of 914 small fruit, and P2 recovers 301. The corresponding recalls are 14.22\% and 32.93\%, a gain of 18.71 percentage points. Across all fruit, matched instances increase from 594 to 848, and F1 increases from 49.09\% to 55.28\%. Precision falls from 71.31\% to 57.26\% as unmatched predictions rise from 239 to 633. Figure~\ref{fig:p2} shows this trade-off directly. Under the fixed confidence and five-epoch protocol, the architecture with the additional feature level provides a larger pool of detectable small instances, with a substantial cost in additional candidates. We evaluate one seed and one held-out video. Joint evaluation of P2 and mask NMS would be a separate experiment.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/p2_comparison.pdf}
+\caption{P2 trade-off on 149 held-out greenhouse frames. Small-fruit recalls pool 914 instances with scaled mask area at most 92 pixels. Overall metrics pool all 1,587 annotated fruits.}
+\label{fig:p2}
+\end{figure}

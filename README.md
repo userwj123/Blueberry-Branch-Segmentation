@@ -58,3 +58,7 @@ BRANCH_DEVICE=cpu python -u src/unet_heldout.py
 The evaluation scripts require the corresponding trained checkpoints. The U-Net reference run uses CPU. Compile the paper from the paper directory with Tectonic or latexmk. The figure script rebuilds the vector plot from the aggregate JSON using ReportLab.
 
 See the [ARIS workflow record](aris/README.md).
+
+## Fruit instance segmentation extension
+
+The revised paper adds public-set fruit checkpoint and mask suppression comparisons, and the five-epoch greenhouse P2 architecture comparison. See [fruit results](results/fruit/) and [fruit experiment instructions](src/fruit/README.md). The paper build chain is in [paper/build.sh](paper/build.sh).
