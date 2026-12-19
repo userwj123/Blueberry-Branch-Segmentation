@@ -1,0 +1,132 @@
+[
+  {
+    "value": 3742,
+    "source": "results/fruit/fruit_instance_comparison.json",
+    "metric": "640/tp"
+  },
+  {
+    "value": 1374,
+    "source": "results/fruit/fruit_instance_comparison.json",
+    "metric": "640/fp"
+  },
+  {
+    "value": 862,
+    "source": "results/fruit/fruit_instance_comparison.json",
+    "metric": "640/fn"
+  },
+  {
+    "value": 4009,
+    "source": "results/fruit/fruit_instance_comparison.json",
+    "metric": "960/tp"
+  },
+  {
+    "value": 1651,
+    "source": "results/fruit/fruit_instance_comparison.json",
+    "metric": "960/fp"
+  },
+  {
+    "value": 595,
+    "source": "results/fruit/fruit_instance_comparison.json",
+    "metric": "960/fn"
+  },
+  {
+    "value": 4009,
+    "source": "results/fruit/mask_nms_summary.json",
+    "metric": "box/tp"
+  },
+  {
+    "value": 1649,
+    "source": "results/fruit/mask_nms_summary.json",
+    "metric": "box/fp"
+  },
+  {
+    "value": 595,
+    "source": "results/fruit/mask_nms_summary.json",
+    "metric": "box/fn"
+  },
+  {
+    "value": 4007,
+    "source": "results/fruit/mask_nms_summary.json",
+    "metric": "mask/tp"
+  },
+  {
+    "value": 1600,
+    "source": "results/fruit/mask_nms_summary.json",
+    "metric": "mask/fp"
+  },
+  {
+    "value": 597,
+    "source": "results/fruit/mask_nms_summary.json",
+    "metric": "mask/fn"
+  },
+  {
+    "value": 1,
+    "source": "results/fruit/mask_nms_summary.json",
+    "metric": "gained"
+  },
+  {
+    "value": 3,
+    "source": "results/fruit/mask_nms_summary.json",
+    "metric": "lost"
+  },
+  {
+    "value": 594,
+    "source": "results/fruit/p2_comparison.json",
+    "metric": "baseline/tp"
+  },
+  {
+    "value": 239,
+    "source": "results/fruit/p2_comparison.json",
+    "metric": "baseline/fp"
+  },
+  {
+    "value": 993,
+    "source": "results/fruit/p2_comparison.json",
+    "metric": "baseline/fn"
+  },
+  {
+    "value": 914,
+    "source": "results/fruit/p2_comparison.json",
+    "metric": "baseline/small_gt"
+  },
+  {
+    "value": 130,
+    "source": "results/fruit/p2_comparison.json",
+    "metric": "baseline/small_hits"
+  },
+  {
+    "value": 92.0,
+    "source": "results/fruit/p2_comparison.json",
+    "metric": "baseline/small_area_cut"
+  },
+  {
+    "value": 848,
+    "source": "results/fruit/p2_comparison.json",
+    "metric": "p2/tp"
+  },
+  {
+    "value": 633,
+    "source": "results/fruit/p2_comparison.json",
+    "metric": "p2/fp"
+  },
+  {
+    "value": 739,
+    "source": "results/fruit/p2_comparison.json",
+    "metric": "p2/fn"
+  },
+  {
+    "value": 914,
+    "source": "results/fruit/p2_comparison.json",
+    "metric": "p2/small_gt"
+  },
+  {
+    "value": 301,
+    "source": "results/fruit/p2_comparison.json",
+    "metric": "p2/small_hits"
+  },
+  {
+    "value": 92.0,
+    "source": "results/fruit/p2_comparison.json",
+    "metric": "p2/small_area_cut"
+  }
+]

@@ -21,3 +21,7 @@ To rebuild the revision with ReportLab and Tectonic installed, run **bash paper/
 ## Qualitative figures and literature revision
 
 The evidence and compile stages were repeated after adding a P2 feature-flow diagram and expanding related work with eight verified references. The course submission PDF was proofed with two optional qualitative panels from archived experiment exports. The public build includes the architecture, study-design and quantitative figures. Qualitative images are supplied separately for the course build. Their filenames and inputs are defined in paper/figures/qualitative.py.
+
+## Submission checks
+
+The course PDF was checked for its author and title, seven pages, six figures, four tables, fifteen numbered references and key outcomes. The ARIS checker verified the presence of all 26 numeric entries in the [fruit claim manifest](fruit_claims.json) against the archived [source results](../results/fruit/). The [checker output](fruit_evidence.json) records this deterministic check. The PDF with both photo panels is supplied through the course upload.

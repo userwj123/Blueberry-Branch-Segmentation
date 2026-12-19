@@ -1,0 +1,189 @@
+{
+  "results": [
+    {
+      "value": "3742",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/fruit_instance_comparison.json",
+      "metric": "640/tp",
+      "status": "verified",
+      "detail": "'3742' found in outputs/Blueberry-Branch-Segmentation/results/fruit/fruit_instance_comparison.json"
+    },
+    {
+      "value": "1374",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/fruit_instance_comparison.json",
+      "metric": "640/fp",
+      "status": "verified",
+      "detail": "'1374' found in outputs/Blueberry-Branch-Segmentation/results/fruit/fruit_instance_comparison.json"
+    },
+    {
+      "value": "862",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/fruit_instance_comparison.json",
+      "metric": "640/fn",
+      "status": "verified",
+      "detail": "'862' found in outputs/Blueberry-Branch-Segmentation/results/fruit/fruit_instance_comparison.json"
+    },
+    {
+      "value": "4009",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/fruit_instance_comparison.json",
+      "metric": "960/tp",
+      "status": "verified",
+      "detail": "'4009' found in outputs/Blueberry-Branch-Segmentation/results/fruit/fruit_instance_comparison.json"
+    },
+    {
+      "value": "1651",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/fruit_instance_comparison.json",
+      "metric": "960/fp",
+      "status": "verified",
+      "detail": "'1651' found in outputs/Blueberry-Branch-Segmentation/results/fruit/fruit_instance_comparison.json"
+    },
+    {
+      "value": "595",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/fruit_instance_comparison.json",
+      "metric": "960/fn",
+      "status": "verified",
+      "detail": "'595' found in outputs/Blueberry-Branch-Segmentation/results/fruit/fruit_instance_comparison.json"
+    },
+    {
+      "value": "4009",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/mask_nms_summary.json",
+      "metric": "box/tp",
+      "status": "verified",
+      "detail": "'4009' found in outputs/Blueberry-Branch-Segmentation/results/fruit/mask_nms_summary.json"
+    },
+    {
+      "value": "1649",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/mask_nms_summary.json",
+      "metric": "box/fp",
+      "status": "verified",
+      "detail": "'1649' found in outputs/Blueberry-Branch-Segmentation/results/fruit/mask_nms_summary.json"
+    },
+    {
+      "value": "595",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/mask_nms_summary.json",
+      "metric": "box/fn",
+      "status": "verified",
+      "detail": "'595' found in outputs/Blueberry-Branch-Segmentation/results/fruit/mask_nms_summary.json"
+    },
+    {
+      "value": "4007",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/mask_nms_summary.json",
+      "metric": "mask/tp",
+      "status": "verified",
+      "detail": "'4007' found in outputs/Blueberry-Branch-Segmentation/results/fruit/mask_nms_summary.json"
+    },
+    {
+      "value": "1600",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/mask_nms_summary.json",
+      "metric": "mask/fp",
+      "status": "verified",
+      "detail": "'1600' found in outputs/Blueberry-Branch-Segmentation/results/fruit/mask_nms_summary.json"
+    },
+    {
+      "value": "597",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/mask_nms_summary.json",
+      "metric": "mask/fn",
+      "status": "verified",
+      "detail": "'597' found in outputs/Blueberry-Branch-Segmentation/results/fruit/mask_nms_summary.json"
+    },
+    {
+      "value": "1",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/mask_nms_summary.json",
+      "metric": "gained",
+      "status": "verified",
+      "detail": "'1' found in outputs/Blueberry-Branch-Segmentation/results/fruit/mask_nms_summary.json"
+    },
+    {
+      "value": "3",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/mask_nms_summary.json",
+      "metric": "lost",
+      "status": "verified",
+      "detail": "'3' found in outputs/Blueberry-Branch-Segmentation/results/fruit/mask_nms_summary.json"
+    },
+    {
+      "value": "594",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/p2_comparison.json",
+      "metric": "baseline/tp",
+      "status": "verified",
+      "detail": "'594' found in outputs/Blueberry-Branch-Segmentation/results/fruit/p2_comparison.json"
+    },
+    {
+      "value": "239",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/p2_comparison.json",
+      "metric": "baseline/fp",
+      "status": "verified",
+      "detail": "'239' found in outputs/Blueberry-Branch-Segmentation/results/fruit/p2_comparison.json"
+    },
+    {
+      "value": "993",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/p2_comparison.json",
+      "metric": "baseline/fn",
+      "status": "verified",
+      "detail": "'993' found in outputs/Blueberry-Branch-Segmentation/results/fruit/p2_comparison.json"
+    },
+    {
+      "value": "914",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/p2_comparison.json",
+      "metric": "baseline/small_gt",
+      "status": "verified",
+      "detail": "'914' found in outputs/Blueberry-Branch-Segmentation/results/fruit/p2_comparison.json"
+    },
+    {
+      "value": "130",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/p2_comparison.json",
+      "metric": "baseline/small_hits",
+      "status": "verified",
+      "detail": "'130' found in outputs/Blueberry-Branch-Segmentation/results/fruit/p2_comparison.json"
+    },
+    {
+      "value": "92.0",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/p2_comparison.json",
+      "metric": "baseline/small_area_cut",
+      "status": "verified",
+      "detail": "'92.0' found in outputs/Blueberry-Branch-Segmentation/results/fruit/p2_comparison.json"
+    },
+    {
+      "value": "848",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/p2_comparison.json",
+      "metric": "p2/tp",
+      "status": "verified",
+      "detail": "'848' found in outputs/Blueberry-Branch-Segmentation/results/fruit/p2_comparison.json"
+    },
+    {
+      "value": "633",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/p2_comparison.json",
+      "metric": "p2/fp",
+      "status": "verified",
+      "detail": "'633' found in outputs/Blueberry-Branch-Segmentation/results/fruit/p2_comparison.json"
+    },
+    {
+      "value": "739",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/p2_comparison.json",
+      "metric": "p2/fn",
+      "status": "verified",
+      "detail": "'739' found in outputs/Blueberry-Branch-Segmentation/results/fruit/p2_comparison.json"
+    },
+    {
+      "value": "914",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/p2_comparison.json",
+      "metric": "p2/small_gt",
+      "status": "verified",
+      "detail": "'914' found in outputs/Blueberry-Branch-Segmentation/results/fruit/p2_comparison.json"
+    },
+    {
+      "value": "301",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/p2_comparison.json",
+      "metric": "p2/small_hits",
+      "status": "verified",
+      "detail": "'301' found in outputs/Blueberry-Branch-Segmentation/results/fruit/p2_comparison.json"
+    },
+    {
+      "value": "92.0",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/p2_comparison.json",
+      "metric": "p2/small_area_cut",
+      "status": "verified",
+      "detail": "'92.0' found in outputs/Blueberry-Branch-Segmentation/results/fruit/p2_comparison.json"
+    }
+  ],
+  "summary": {
+    "verified": 26
+  }
+}
