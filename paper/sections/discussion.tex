@@ -7,6 +7,11 @@ The test split represents a single greenhouse recording. The paired seeds quanti
 
 The fruit experiments use complementary test sets: the public benchmark measures instance agreement with the published labels, while the greenhouse split tests adaptation to our recorded scenes. The P2 comparison uses a short training budget and a fixed confidence threshold; calibration curves and multi-seed repetitions would help separate learned ranking quality from the operating-point effect. Branch retrieval does not establish that a fruit is linked to a particular branch, which would require instance-level attachment annotations.
 
+\IfFileExists{figures/fruit_examples.jpg}{
+\paragraph{Qualitative interpretation.}
+Figure~\ref{fig:fruitqual} shows how multiple instance masks accumulate within crowded clusters. The visual panels show both aligned masks and excess predictions, so prediction count alone cannot establish improved recall. Figure~\ref{fig:branchqual} shows that a fixed area budget can leave gaps along an annotated strand while allocating candidates to other structures. A harvesting system would still need continuity and geometric checks before using such candidates as support locations.
+}{}
+
 \section{Conclusion}
 Adding P2 improves small-fruit recall and overall F1 on our greenhouse test video at the cost of lower precision. Mask suppression modestly improves F1 on the public dataset through fewer unmatched predictions. These two results motivate evaluating recall and candidate reliability together for harvesting.
 On a video-disjoint blueberry dataset with partial labels, restricted Dice can reward predictions that cover most of the frame. Area-conditioned recall and thresholded overlap expose complementary failure modes. An area penalty improves the matched partial DeepLabV3 baseline on the held-out video. Fruit guidance produces smaller and variable held-out effects. The U-Net control improves ranking while leaving binary mask quality unresolved at the chosen threshold.

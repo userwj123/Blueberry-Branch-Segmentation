@@ -7,8 +7,7 @@ A robot that stabilizes a blueberry branch before picking needs to locate visibl
 
 For fruit instances, we compare box and mask suppression on shared candidates and test a finer prediction head under a matched short-training protocol. For branches, we first quantify how restricted Dice behaves under trivial predictions. We then compare partial supervision with an all-unmarked-background proxy, test an area penalty and assess predicted fruit guidance against RGB-only controls. We include a three-seed comparison at higher training resolution and a compact U-Net control. The experiments focus on pixel scores for visible marked branches.
 
-\section{Related Work}
-AgriVision provides real-world imagery and evaluation resources for dense blueberry perception~\cite{owais2025agrivision}. Our task complements fruit segmentation by examining fine branch structures whose connection to fruit can be verified in the image. DeepLabV3~\cite{chen2017rethinking} aggregates context with atrous convolution and MobileNetV3~\cite{howard2019mobilenetv3} provides a lightweight backbone. U-Net~\cite{ronneberger2015unet} combines encoder and decoder features through skip connections. Skeleton Recall~\cite{kirchhoff2024skeleton} emphasizes thin annotated structures. We use a binary, ignore-aware adaptation to test whether centerline supervision helps recover marked blueberry branches.
+\input{sections/related}
 
 \section{Branch Data and Methods}\label{sec:data}
 \paragraph{Data and split.}
