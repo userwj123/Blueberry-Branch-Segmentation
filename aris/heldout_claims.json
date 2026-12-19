@@ -1,212 +1,212 @@
 [
   {
     "value": 0.1417306837661101,
-    "source": "aris/heldout_deeplab.json",
+    "source": "results/final/heldout_01/report.json",
     "metric": "full/recall_top5"
   },
   {
     "value": 0.24028950542822677,
-    "source": "aris/heldout_deeplab.json",
+    "source": "results/final/heldout_01/report.json",
     "metric": "full/recall_top10"
   },
   {
     "value": 0.01916173409184662,
-    "source": "aris/heldout_deeplab.json",
+    "source": "results/final/heldout_01/report.json",
     "metric": "full/polygon_dice"
   },
   {
     "value": 0.07470001904640976,
-    "source": "aris/heldout_deeplab.json",
+    "source": "results/final/heldout_01/report.json",
     "metric": "partial/recall_top5"
   },
   {
     "value": 0.14423211224684146,
-    "source": "aris/heldout_deeplab.json",
+    "source": "results/final/heldout_01/report.json",
     "metric": "partial/recall_top10"
   },
   {
     "value": 0.0102774714065641,
-    "source": "aris/heldout_deeplab.json",
+    "source": "results/final/heldout_01/report.json",
     "metric": "partial/polygon_dice"
   },
   {
     "value": 0.15932956637673798,
-    "source": "aris/heldout_deeplab.json",
+    "source": "results/final/heldout_01/report.json",
     "metric": "rgb_area/recall_top5"
   },
   {
     "value": 0.266789410196178,
-    "source": "aris/heldout_deeplab.json",
+    "source": "results/final/heldout_01/report.json",
     "metric": "rgb_area/recall_top10"
   },
   {
     "value": 0.032987236813666464,
-    "source": "aris/heldout_deeplab.json",
+    "source": "results/final/heldout_01/report.json",
     "metric": "rgb_area/polygon_dice"
   },
   {
     "value": 0.1478128372801727,
-    "source": "aris/heldout_deeplab.json",
+    "source": "results/final/heldout_01/report.json",
     "metric": "guided_area/recall_top5"
   },
   {
     "value": 0.25889149895244745,
-    "source": "aris/heldout_deeplab.json",
+    "source": "results/final/heldout_01/report.json",
     "metric": "guided_area/recall_top10"
   },
   {
     "value": 0.029796119466016,
-    "source": "aris/heldout_deeplab.json",
+    "source": "results/final/heldout_01/report.json",
     "metric": "guided_area/polygon_dice"
   },
   {
     "value": 0.13628341057710622,
-    "source": "aris/heldout_deeplab.json",
+    "source": "results/final/heldout_01/report.json",
     "metric": "rgb_area_structure/recall_top5"
   },
   {
     "value": 0.2274141324360358,
-    "source": "aris/heldout_deeplab.json",
+    "source": "results/final/heldout_01/report.json",
     "metric": "rgb_area_structure/recall_top10"
   },
   {
     "value": 0.02984048862137386,
-    "source": "aris/heldout_deeplab.json",
+    "source": "results/final/heldout_01/report.json",
     "metric": "rgb_area_structure/polygon_dice"
   },
   {
     "value": 0.15182528093454384,
-    "source": "aris/heldout_deeplab.json",
+    "source": "results/final/heldout_01/report.json",
     "metric": "guided_area_structure/recall_top5"
   },
   {
     "value": 0.2600723763570567,
-    "source": "aris/heldout_deeplab.json",
+    "source": "results/final/heldout_01/report.json",
     "metric": "guided_area_structure/recall_top10"
   },
   {
     "value": 0.02892749585816257,
-    "source": "aris/heldout_deeplab.json",
+    "source": "results/final/heldout_01/report.json",
     "metric": "guided_area_structure/polygon_dice"
   },
   {
     "value": 0.13097581105961525,
-    "source": "aris/heldout_deeplab.json",
+    "source": "results/final/heldout_01/report.json",
     "metric": "rgb_640_seed42/recall_top5"
   },
   {
     "value": 0.23315345057456668,
-    "source": "aris/heldout_deeplab.json",
+    "source": "results/final/heldout_01/report.json",
     "metric": "rgb_640_seed42/recall_top10"
   },
   {
     "value": 0.026488308249580816,
-    "source": "aris/heldout_deeplab.json",
+    "source": "results/final/heldout_01/report.json",
     "metric": "rgb_640_seed42/polygon_dice"
   },
   {
     "value": 0.16613548346136753,
-    "source": "aris/heldout_deeplab.json",
+    "source": "results/final/heldout_01/report.json",
     "metric": "guided_640_seed42/recall_top5"
   },
   {
     "value": 0.27237635705669483,
-    "source": "aris/heldout_deeplab.json",
+    "source": "results/final/heldout_01/report.json",
     "metric": "guided_640_seed42/recall_top10"
   },
   {
     "value": 0.034980910651600174,
-    "source": "aris/heldout_deeplab.json",
+    "source": "results/final/heldout_01/report.json",
     "metric": "guided_640_seed42/polygon_dice"
   },
   {
     "value": 0.1478001396736715,
-    "source": "aris/heldout_deeplab.json",
+    "source": "results/final/heldout_01/report.json",
     "metric": "rgb_640_seed43/recall_top5"
   },
   {
     "value": 0.24818741667195734,
-    "source": "aris/heldout_deeplab.json",
+    "source": "results/final/heldout_01/report.json",
     "metric": "rgb_640_seed43/recall_top10"
   },
   {
     "value": 0.033002373972876226,
-    "source": "aris/heldout_deeplab.json",
+    "source": "results/final/heldout_01/report.json",
     "metric": "rgb_640_seed43/polygon_dice"
   },
   {
     "value": 0.1439146720843121,
-    "source": "aris/heldout_deeplab.json",
+    "source": "results/final/heldout_01/report.json",
     "metric": "guided_640_seed43/recall_top5"
   },
   {
     "value": 0.24055615516475146,
-    "source": "aris/heldout_deeplab.json",
+    "source": "results/final/heldout_01/report.json",
     "metric": "guided_640_seed43/recall_top10"
   },
   {
     "value": 0.029060941227499457,
-    "source": "aris/heldout_deeplab.json",
+    "source": "results/final/heldout_01/report.json",
     "metric": "guided_640_seed43/polygon_dice"
   },
   {
     "value": 0.11361818297250968,
-    "source": "aris/heldout_deeplab.json",
+    "source": "results/final/heldout_01/report.json",
     "metric": "rgb_640_seed44/recall_top5"
   },
   {
     "value": 0.20322519205129833,
-    "source": "aris/heldout_deeplab.json",
+    "source": "results/final/heldout_01/report.json",
     "metric": "rgb_640_seed44/recall_top10"
   },
   {
     "value": 0.02490943709696297,
-    "source": "aris/heldout_deeplab.json",
+    "source": "results/final/heldout_01/report.json",
     "metric": "rgb_640_seed44/polygon_dice"
   },
   {
     "value": 0.13326138022982667,
-    "source": "aris/heldout_deeplab.json",
+    "source": "results/final/heldout_01/report.json",
     "metric": "guided_640_seed44/recall_top5"
   },
   {
     "value": 0.23576915751380864,
-    "source": "aris/heldout_deeplab.json",
+    "source": "results/final/heldout_01/report.json",
     "metric": "guided_640_seed44/recall_top10"
   },
   {
     "value": 0.026739914469790863,
-    "source": "aris/heldout_deeplab.json",
+    "source": "results/final/heldout_01/report.json",
     "metric": "guided_640_seed44/polygon_dice"
   },
   {
     "value": 0.3268744841597359,
-    "source": "aris/heldout_unet.json",
+    "source": "results/final/unet_01/heldout.json",
     "metric": "rgb_unet/recall_top5"
   },
   {
     "value": 0.477480794870167,
-    "source": "aris/heldout_unet.json",
+    "source": "results/final/unet_01/heldout.json",
     "metric": "rgb_unet/recall_top10"
   },
   {
     "value": 0.0,
-    "source": "aris/heldout_unet.json",
+    "source": "results/final/unet_01/heldout.json",
     "metric": "rgb_unet/polygon_dice"
   },
   {
     "value": 0.3281696400228557,
-    "source": "aris/heldout_unet.json",
+    "source": "results/final/unet_01/heldout.json",
     "metric": "guided_unet/recall_top5"
   },
   {
     "value": 0.4833597866802108,
-    "source": "aris/heldout_unet.json",
+    "source": "results/final/unet_01/heldout.json",
     "metric": "guided_unet/recall_top10"
   },
   {
     "value": 0.0,
-    "source": "aris/heldout_unet.json",
+    "source": "results/final/unet_01/heldout.json",
     "metric": "guided_unet/polygon_dice"
   }
 ]

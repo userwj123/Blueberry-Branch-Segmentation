@@ -2,297 +2,297 @@
   "results": [
     {
       "value": "0.1417306837661101",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json",
+      "source": "results/final/heldout_01/report.json",
       "metric": "full/recall_top5",
       "status": "verified",
-      "detail": "'0.1417306837661101' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json"
+      "detail": "'0.1417306837661101' found in results/final/heldout_01/report.json"
     },
     {
       "value": "0.24028950542822677",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json",
+      "source": "results/final/heldout_01/report.json",
       "metric": "full/recall_top10",
       "status": "verified",
-      "detail": "'0.24028950542822677' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json"
+      "detail": "'0.24028950542822677' found in results/final/heldout_01/report.json"
     },
     {
       "value": "0.01916173409184662",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json",
+      "source": "results/final/heldout_01/report.json",
       "metric": "full/polygon_dice",
       "status": "verified",
-      "detail": "'0.01916173409184662' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json"
+      "detail": "'0.01916173409184662' found in results/final/heldout_01/report.json"
     },
     {
       "value": "0.07470001904640976",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json",
+      "source": "results/final/heldout_01/report.json",
       "metric": "partial/recall_top5",
       "status": "verified",
-      "detail": "'0.07470001904640976' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json"
+      "detail": "'0.07470001904640976' found in results/final/heldout_01/report.json"
     },
     {
       "value": "0.14423211224684146",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json",
+      "source": "results/final/heldout_01/report.json",
       "metric": "partial/recall_top10",
       "status": "verified",
-      "detail": "'0.14423211224684146' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json"
+      "detail": "'0.14423211224684146' found in results/final/heldout_01/report.json"
     },
     {
       "value": "0.0102774714065641",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json",
+      "source": "results/final/heldout_01/report.json",
       "metric": "partial/polygon_dice",
       "status": "verified",
-      "detail": "'0.0102774714065641' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json"
+      "detail": "'0.0102774714065641' found in results/final/heldout_01/report.json"
     },
     {
       "value": "0.15932956637673798",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json",
+      "source": "results/final/heldout_01/report.json",
       "metric": "rgb_area/recall_top5",
       "status": "verified",
-      "detail": "'0.15932956637673798' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json"
+      "detail": "'0.15932956637673798' found in results/final/heldout_01/report.json"
     },
     {
       "value": "0.266789410196178",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json",
+      "source": "results/final/heldout_01/report.json",
       "metric": "rgb_area/recall_top10",
       "status": "verified",
-      "detail": "'0.266789410196178' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json"
+      "detail": "'0.266789410196178' found in results/final/heldout_01/report.json"
     },
     {
       "value": "0.032987236813666464",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json",
+      "source": "results/final/heldout_01/report.json",
       "metric": "rgb_area/polygon_dice",
       "status": "verified",
-      "detail": "'0.032987236813666464' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json"
+      "detail": "'0.032987236813666464' found in results/final/heldout_01/report.json"
     },
     {
       "value": "0.1478128372801727",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json",
+      "source": "results/final/heldout_01/report.json",
       "metric": "guided_area/recall_top5",
       "status": "verified",
-      "detail": "'0.1478128372801727' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json"
+      "detail": "'0.1478128372801727' found in results/final/heldout_01/report.json"
     },
     {
       "value": "0.25889149895244745",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json",
+      "source": "results/final/heldout_01/report.json",
       "metric": "guided_area/recall_top10",
       "status": "verified",
-      "detail": "'0.25889149895244745' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json"
+      "detail": "'0.25889149895244745' found in results/final/heldout_01/report.json"
     },
     {
       "value": "0.029796119466016",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json",
+      "source": "results/final/heldout_01/report.json",
       "metric": "guided_area/polygon_dice",
       "status": "verified",
-      "detail": "'0.029796119466016' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json"
+      "detail": "'0.029796119466016' found in results/final/heldout_01/report.json"
     },
     {
       "value": "0.13628341057710622",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json",
+      "source": "results/final/heldout_01/report.json",
       "metric": "rgb_area_structure/recall_top5",
       "status": "verified",
-      "detail": "'0.13628341057710622' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json"
+      "detail": "'0.13628341057710622' found in results/final/heldout_01/report.json"
     },
     {
       "value": "0.2274141324360358",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json",
+      "source": "results/final/heldout_01/report.json",
       "metric": "rgb_area_structure/recall_top10",
       "status": "verified",
-      "detail": "'0.2274141324360358' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json"
+      "detail": "'0.2274141324360358' found in results/final/heldout_01/report.json"
     },
     {
       "value": "0.02984048862137386",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json",
+      "source": "results/final/heldout_01/report.json",
       "metric": "rgb_area_structure/polygon_dice",
       "status": "verified",
-      "detail": "'0.02984048862137386' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json"
+      "detail": "'0.02984048862137386' found in results/final/heldout_01/report.json"
     },
     {
       "value": "0.15182528093454384",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json",
+      "source": "results/final/heldout_01/report.json",
       "metric": "guided_area_structure/recall_top5",
       "status": "verified",
-      "detail": "'0.15182528093454384' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json"
+      "detail": "'0.15182528093454384' found in results/final/heldout_01/report.json"
     },
     {
       "value": "0.2600723763570567",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json",
+      "source": "results/final/heldout_01/report.json",
       "metric": "guided_area_structure/recall_top10",
       "status": "verified",
-      "detail": "'0.2600723763570567' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json"
+      "detail": "'0.2600723763570567' found in results/final/heldout_01/report.json"
     },
     {
       "value": "0.02892749585816257",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json",
+      "source": "results/final/heldout_01/report.json",
       "metric": "guided_area_structure/polygon_dice",
       "status": "verified",
-      "detail": "'0.02892749585816257' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json"
+      "detail": "'0.02892749585816257' found in results/final/heldout_01/report.json"
     },
     {
       "value": "0.13097581105961525",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json",
+      "source": "results/final/heldout_01/report.json",
       "metric": "rgb_640_seed42/recall_top5",
       "status": "verified",
-      "detail": "'0.13097581105961525' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json"
+      "detail": "'0.13097581105961525' found in results/final/heldout_01/report.json"
     },
     {
       "value": "0.23315345057456668",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json",
+      "source": "results/final/heldout_01/report.json",
       "metric": "rgb_640_seed42/recall_top10",
       "status": "verified",
-      "detail": "'0.23315345057456668' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json"
+      "detail": "'0.23315345057456668' found in results/final/heldout_01/report.json"
     },
     {
       "value": "0.026488308249580816",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json",
+      "source": "results/final/heldout_01/report.json",
       "metric": "rgb_640_seed42/polygon_dice",
       "status": "verified",
-      "detail": "'0.026488308249580816' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json"
+      "detail": "'0.026488308249580816' found in results/final/heldout_01/report.json"
     },
     {
       "value": "0.16613548346136753",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json",
+      "source": "results/final/heldout_01/report.json",
       "metric": "guided_640_seed42/recall_top5",
       "status": "verified",
-      "detail": "'0.16613548346136753' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json"
+      "detail": "'0.16613548346136753' found in results/final/heldout_01/report.json"
     },
     {
       "value": "0.27237635705669483",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json",
+      "source": "results/final/heldout_01/report.json",
       "metric": "guided_640_seed42/recall_top10",
       "status": "verified",
-      "detail": "'0.27237635705669483' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json"
+      "detail": "'0.27237635705669483' found in results/final/heldout_01/report.json"
     },
     {
       "value": "0.034980910651600174",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json",
+      "source": "results/final/heldout_01/report.json",
       "metric": "guided_640_seed42/polygon_dice",
       "status": "verified",
-      "detail": "'0.034980910651600174' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json"
+      "detail": "'0.034980910651600174' found in results/final/heldout_01/report.json"
     },
     {
       "value": "0.1478001396736715",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json",
+      "source": "results/final/heldout_01/report.json",
       "metric": "rgb_640_seed43/recall_top5",
       "status": "verified",
-      "detail": "'0.1478001396736715' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json"
+      "detail": "'0.1478001396736715' found in results/final/heldout_01/report.json"
     },
     {
       "value": "0.24818741667195734",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json",
+      "source": "results/final/heldout_01/report.json",
       "metric": "rgb_640_seed43/recall_top10",
       "status": "verified",
-      "detail": "'0.24818741667195734' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json"
+      "detail": "'0.24818741667195734' found in results/final/heldout_01/report.json"
     },
     {
       "value": "0.033002373972876226",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json",
+      "source": "results/final/heldout_01/report.json",
       "metric": "rgb_640_seed43/polygon_dice",
       "status": "verified",
-      "detail": "'0.033002373972876226' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json"
+      "detail": "'0.033002373972876226' found in results/final/heldout_01/report.json"
     },
     {
       "value": "0.1439146720843121",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json",
+      "source": "results/final/heldout_01/report.json",
       "metric": "guided_640_seed43/recall_top5",
       "status": "verified",
-      "detail": "'0.1439146720843121' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json"
+      "detail": "'0.1439146720843121' found in results/final/heldout_01/report.json"
     },
     {
       "value": "0.24055615516475146",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json",
+      "source": "results/final/heldout_01/report.json",
       "metric": "guided_640_seed43/recall_top10",
       "status": "verified",
-      "detail": "'0.24055615516475146' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json"
+      "detail": "'0.24055615516475146' found in results/final/heldout_01/report.json"
     },
     {
       "value": "0.029060941227499457",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json",
+      "source": "results/final/heldout_01/report.json",
       "metric": "guided_640_seed43/polygon_dice",
       "status": "verified",
-      "detail": "'0.029060941227499457' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json"
+      "detail": "'0.029060941227499457' found in results/final/heldout_01/report.json"
     },
     {
       "value": "0.11361818297250968",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json",
+      "source": "results/final/heldout_01/report.json",
       "metric": "rgb_640_seed44/recall_top5",
       "status": "verified",
-      "detail": "'0.11361818297250968' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json"
+      "detail": "'0.11361818297250968' found in results/final/heldout_01/report.json"
     },
     {
       "value": "0.20322519205129833",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json",
+      "source": "results/final/heldout_01/report.json",
       "metric": "rgb_640_seed44/recall_top10",
       "status": "verified",
-      "detail": "'0.20322519205129833' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json"
+      "detail": "'0.20322519205129833' found in results/final/heldout_01/report.json"
     },
     {
       "value": "0.02490943709696297",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json",
+      "source": "results/final/heldout_01/report.json",
       "metric": "rgb_640_seed44/polygon_dice",
       "status": "verified",
-      "detail": "'0.02490943709696297' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json"
+      "detail": "'0.02490943709696297' found in results/final/heldout_01/report.json"
     },
     {
       "value": "0.13326138022982667",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json",
+      "source": "results/final/heldout_01/report.json",
       "metric": "guided_640_seed44/recall_top5",
       "status": "verified",
-      "detail": "'0.13326138022982667' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json"
+      "detail": "'0.13326138022982667' found in results/final/heldout_01/report.json"
     },
     {
       "value": "0.23576915751380864",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json",
+      "source": "results/final/heldout_01/report.json",
       "metric": "guided_640_seed44/recall_top10",
       "status": "verified",
-      "detail": "'0.23576915751380864' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json"
+      "detail": "'0.23576915751380864' found in results/final/heldout_01/report.json"
     },
     {
       "value": "0.026739914469790863",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json",
+      "source": "results/final/heldout_01/report.json",
       "metric": "guided_640_seed44/polygon_dice",
       "status": "verified",
-      "detail": "'0.026739914469790863' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_deeplab.json"
+      "detail": "'0.026739914469790863' found in results/final/heldout_01/report.json"
     },
     {
       "value": "0.3268744841597359",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_unet.json",
+      "source": "results/final/unet_01/heldout.json",
       "metric": "rgb_unet/recall_top5",
       "status": "verified",
-      "detail": "'0.3268744841597359' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_unet.json"
+      "detail": "'0.3268744841597359' found in results/final/unet_01/heldout.json"
     },
     {
       "value": "0.477480794870167",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_unet.json",
+      "source": "results/final/unet_01/heldout.json",
       "metric": "rgb_unet/recall_top10",
       "status": "verified",
-      "detail": "'0.477480794870167' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_unet.json"
+      "detail": "'0.477480794870167' found in results/final/unet_01/heldout.json"
     },
     {
       "value": "0.0",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_unet.json",
+      "source": "results/final/unet_01/heldout.json",
       "metric": "rgb_unet/polygon_dice",
       "status": "verified",
-      "detail": "'0.0' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_unet.json"
+      "detail": "'0.0' found in results/final/unet_01/heldout.json"
     },
     {
       "value": "0.3281696400228557",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_unet.json",
+      "source": "results/final/unet_01/heldout.json",
       "metric": "guided_unet/recall_top5",
       "status": "verified",
-      "detail": "'0.3281696400228557' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_unet.json"
+      "detail": "'0.3281696400228557' found in results/final/unet_01/heldout.json"
     },
     {
       "value": "0.4833597866802108",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_unet.json",
+      "source": "results/final/unet_01/heldout.json",
       "metric": "guided_unet/recall_top10",
       "status": "verified",
-      "detail": "'0.4833597866802108' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_unet.json"
+      "detail": "'0.4833597866802108' found in results/final/unet_01/heldout.json"
     },
     {
       "value": "0.0",
-      "source": "outputs/Blueberry-Branch-Segmentation/aris/heldout_unet.json",
+      "source": "results/final/unet_01/heldout.json",
       "metric": "guided_unet/polygon_dice",
       "status": "verified",
-      "detail": "'0.0' found in outputs/Blueberry-Branch-Segmentation/aris/heldout_unet.json"
+      "detail": "'0.0' found in results/final/unet_01/heldout.json"
     }
   ],
   "summary": {

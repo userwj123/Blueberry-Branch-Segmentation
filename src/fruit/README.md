@@ -1,7 +1,9 @@
-# Fruit experiment inputs and commands
+# Fruit experimental inputs
 
-The scripts are archived from the executed jobs. They require the corresponding source images, labels, and checkpoints. Python 3.12 with ultralytics 8.4.171 was used for the reruns.
+| Experiment | Inputs | Code |
+| --- | --- | --- |
+| Public checkpoint comparison | 100 BSAIL test images, single-class YOLO polygons, paired 640 and 960 checkpoints | evaluate.py |
+| Shared-candidate suppression | Same test inputs and 960 checkpoint | mask_nms_trial.py |
+| Greenhouse P2 comparison | 550 images and labels, grouped split manifest with image size, and 640 initialization checkpoint | train_pair.py and retry_patch.py |
 
-Use a dedicated working directory named fruit_pair_1218_7nj6b6. Supply 640.pt and 960.pt and the 100 manually annotated BSAIL test images. The converted labels are single-class YOLO polygons; images and labels are in images/test and labels/test. Supply records.json as an array with image and label paths relative to the working directory. Checkpoint hashes are recorded in results/fruit/fruit_instance_comparison.json. Copy evaluate.py and mask_nms_trial.py into the working directory and run python evaluate.py 640, python evaluate.py 960, then python mask_nms_trial.py there.
-
-Use a second working directory beside fruit_pair_1218_7nj6b6 for the greenhouse experiment. Supply the greenhouse manifest and data in a third sibling directory named branch_course_20261216, with the manifest at its root. The record needs the image and label paths relative to data, the split, fruits count, and size as [width, height]. Fruit is class 1 and branch is class 0 in source labels. Copy train_pair.py and retry_patch.py into the second working directory. Run python train_pair.py to produce the baseline. The archived initial P2 run stops in validation due to a grid mismatch. Run python retry_patch.py and then python train_p2_fixed.py to rerun P2 with corrected validation and preserve the baseline. P2 final evaluation uses the same original-image matching code as the baseline.
+The public tests use relative image and label paths from records.json. Checkpoint identifiers are in the [evaluation archive](../../results/fruit/fruit_instance_comparison.json). P2 uses the same greenhouse split as the branch study, and the validation patch aligns the P2 output grid to the target mask grid. The original data and checkpoints are required to rerun the published scores.

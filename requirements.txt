@@ -4,3 +4,4 @@ numpy
 opencv-python-headless
 scipy
 scikit-image
+ultralytics==8.4.171
