@@ -1,11 +1,8 @@
 \section{Discussion and Limitations}
 Ranking at a fixed budget addresses a concrete question for downstream visual search: which limited set of pixels contains the most confirmed branch evidence? It also enables comparison of models with very different score scales. Sparse and possibly disconnected high-score regions can still achieve useful recall. Safe support requires continuous, correctly associated branches and additional geometric verification, which these scores do not measure.
 
-The area penalty deliberately favors smaller responses. The reduced predicted area is consistent with this training objective. Improved fixed-budget recall provides separate evidence that the remaining responses are better ranked. Empty U-Net masks demonstrate the importance of reporting the frozen thresholded operating point. Threshold selection on validation data would constitute a separate calibration study. We report the observed performance at 0.5 for a common reference.
 
-The greenhouse test split represents a single greenhouse recording. The paired seeds quantify variability in training on one split and do not capture geographic, seasonal, or plant-level variation. The annotation policy provides no labels for uncertain branch attachments. Consequently, these data support evaluation of marked-pixel recovery, and comprehensive background precision, individual branch assignment, 3D localization and robotic task success remain outside the evaluation. Several exploratory comparisons used the same test recordings. The results describe performance on these particular splits, and a new recording would provide an independent confirmation.
-
-The fruit experiments use complementary test sets: the public benchmark measures instance agreement with the published labels, while the greenhouse split tests adaptation to our recorded scenes. The three-seed comparison supports a recall benefit under the short training budget. Longer schedules could change the precision trade-off. Branch retrieval does not establish that a fruit is linked to a particular branch, which would require instance-level attachment annotations.
+The branch and repeated-seed experiments use one held-out recording. The five-fold fruit comparison rotates recordings, but field conditions and plant identity may still overlap. The analysis is exploratory because we inspected earlier results on these recordings. Missing attachment labels preclude measuring whether a selected segment belongs to a particular fruit. A physical trial should compare direct picking with support followed by visual relocalization, measuring target displacement, approach retries and cycle time.
 
 \IfFileExists{figures/fruit_examples.jpg}{
 \paragraph{Qualitative interpretation.}
@@ -13,8 +10,7 @@ Figure~\ref{fig:fruitqual} shows how multiple instance masks accumulate within c
 }{}
 
 \section{Conclusion}
-Adding P2 improves small-fruit recall and overall F1 on our greenhouse test video at the cost of lower precision. Mask suppression reduces unmatched predictions on the public benchmark and in all three P2 greenhouse runs. These two results motivate evaluating recall and candidate reliability together for harvesting.
-On a video-disjoint blueberry dataset with partial labels, restricted Dice can reward predictions that cover most of the frame. Area-conditioned recall and thresholded overlap expose complementary failure modes. An area penalty improves the matched partial DeepLabV3 baseline on the held-out video. Fruit guidance produces smaller and variable held-out effects. The U-Net control improves ranking while leaving binary mask quality unresolved at the chosen threshold.
+P2 with mask suppression improved F1 on four of five videos. Equal fusion led the calibrated comparison but required two models. Area regularization concentrated branch responses. Fruit-conditioned limits added no gain. Support selection still requires attachment verification.
 
 \paragraph{Availability and workflow.}
 The \href{https://github.com/userwj123/Blueberry-Branch-Segmentation}{public repository} includes source code, aggregate results and ARIS workflow records. The greenhouse images, annotations and checkpoints are private. The \href{https://github.com/userwj123/Blueberry-Branch-Segmentation/tree/main/aris}{ARIS workflow} structured experiment planning, numerical evidence checks and manuscript preparation. Codex assisted with implementation, English drafting and review.

@@ -1,0 +1,287 @@
+{
+  "results": [
+    {
+      "value": "0.3000444416227541",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json",
+      "metric": "42_fixed/test/recall_top5",
+      "status": "verified",
+      "detail": "'0.3000444416227541' found in outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json"
+    },
+    {
+      "value": "0.4567709986667513",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json",
+      "metric": "42_fixed/test/recall_top10",
+      "status": "verified",
+      "detail": "'0.4567709986667513' found in outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json"
+    },
+    {
+      "value": "0.06632504049066723",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json",
+      "metric": "42_fixed/test/polygon_dice",
+      "status": "verified",
+      "detail": "'0.06632504049066723' found in outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json"
+    },
+    {
+      "value": "0.01755896083817026",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json",
+      "metric": "42_fixed/test/predicted_area",
+      "status": "verified",
+      "detail": "'0.01755896083817026' found in outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json"
+    },
+    {
+      "value": "0.3000444416227541",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json",
+      "metric": "42_adaptive/test/recall_top5",
+      "status": "verified",
+      "detail": "'0.3000444416227541' found in outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json"
+    },
+    {
+      "value": "0.4567709986667513",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json",
+      "metric": "42_adaptive/test/recall_top10",
+      "status": "verified",
+      "detail": "'0.4567709986667513' found in outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json"
+    },
+    {
+      "value": "0.06632504049066723",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json",
+      "metric": "42_adaptive/test/polygon_dice",
+      "status": "verified",
+      "detail": "'0.06632504049066723' found in outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json"
+    },
+    {
+      "value": "0.01755896083817026",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json",
+      "metric": "42_adaptive/test/predicted_area",
+      "status": "verified",
+      "detail": "'0.01755896083817026' found in outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json"
+    },
+    {
+      "value": "0.27812837280172686",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json",
+      "metric": "43_fixed/test/recall_top5",
+      "status": "verified",
+      "detail": "'0.27812837280172686' found in outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json"
+    },
+    {
+      "value": "0.4390324423846105",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json",
+      "metric": "43_fixed/test/recall_top10",
+      "status": "verified",
+      "detail": "'0.4390324423846105' found in outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json"
+    },
+    {
+      "value": "0.0",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json",
+      "metric": "43_fixed/test/polygon_dice",
+      "status": "verified",
+      "detail": "'0.0' found in outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json"
+    },
+    {
+      "value": "0.0",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json",
+      "metric": "43_fixed/test/predicted_area",
+      "status": "verified",
+      "detail": "'0.0' found in outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json"
+    },
+    {
+      "value": "0.27812837280172686",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json",
+      "metric": "43_adaptive/test/recall_top5",
+      "status": "verified",
+      "detail": "'0.27812837280172686' found in outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json"
+    },
+    {
+      "value": "0.4390324423846105",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json",
+      "metric": "43_adaptive/test/recall_top10",
+      "status": "verified",
+      "detail": "'0.4390324423846105' found in outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json"
+    },
+    {
+      "value": "0.0",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json",
+      "metric": "43_adaptive/test/polygon_dice",
+      "status": "verified",
+      "detail": "'0.0' found in outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json"
+    },
+    {
+      "value": "0.0",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json",
+      "metric": "43_adaptive/test/predicted_area",
+      "status": "verified",
+      "detail": "'0.0' found in outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json"
+    },
+    {
+      "value": "0.282940765665672",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json",
+      "metric": "44_fixed/test/recall_top5",
+      "status": "verified",
+      "detail": "'0.282940765665672' found in outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json"
+    },
+    {
+      "value": "0.4311472287473811",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json",
+      "metric": "44_fixed/test/recall_top10",
+      "status": "verified",
+      "detail": "'0.4311472287473811' found in outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json"
+    },
+    {
+      "value": "0.0",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json",
+      "metric": "44_fixed/test/polygon_dice",
+      "status": "verified",
+      "detail": "'0.0' found in outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json"
+    },
+    {
+      "value": "0.0",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json",
+      "metric": "44_fixed/test/predicted_area",
+      "status": "verified",
+      "detail": "'0.0' found in outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json"
+    },
+    {
+      "value": "0.282940765665672",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json",
+      "metric": "44_adaptive/test/recall_top5",
+      "status": "verified",
+      "detail": "'0.282940765665672' found in outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json"
+    },
+    {
+      "value": "0.4311472287473811",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json",
+      "metric": "44_adaptive/test/recall_top10",
+      "status": "verified",
+      "detail": "'0.4311472287473811' found in outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json"
+    },
+    {
+      "value": "0.0",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json",
+      "metric": "44_adaptive/test/polygon_dice",
+      "status": "verified",
+      "detail": "'0.0' found in outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json"
+    },
+    {
+      "value": "0.0",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json",
+      "metric": "44_adaptive/test/predicted_area",
+      "status": "verified",
+      "detail": "'0.0' found in outputs/Blueberry-Branch-Segmentation/results/adaptive_area.json"
+    },
+    {
+      "value": "0.7822403115835084",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/video_folds.json",
+      "metric": "macro/baseline_box/precision",
+      "status": "verified",
+      "detail": "'0.7822403115835084' found in outputs/Blueberry-Branch-Segmentation/results/fruit/video_folds.json"
+    },
+    {
+      "value": "0.6316525903497396",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/video_folds.json",
+      "metric": "macro/baseline_box/recall",
+      "status": "verified",
+      "detail": "'0.6316525903497396' found in outputs/Blueberry-Branch-Segmentation/results/fruit/video_folds.json"
+    },
+    {
+      "value": "0.32113220745195203",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/video_folds.json",
+      "metric": "macro/baseline_box/small_recall",
+      "status": "verified",
+      "detail": "'0.32113220745195203' found in outputs/Blueberry-Branch-Segmentation/results/fruit/video_folds.json"
+    },
+    {
+      "value": "0.6917816783698542",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/video_folds.json",
+      "metric": "macro/baseline_box/f1",
+      "status": "verified",
+      "detail": "'0.6917816783698542' found in outputs/Blueberry-Branch-Segmentation/results/fruit/video_folds.json"
+    },
+    {
+      "value": "0.8060689559688972",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/video_folds.json",
+      "metric": "macro/baseline_mask/precision",
+      "status": "verified",
+      "detail": "'0.8060689559688972' found in outputs/Blueberry-Branch-Segmentation/results/fruit/video_folds.json"
+    },
+    {
+      "value": "0.6314995681615223",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/video_folds.json",
+      "metric": "macro/baseline_mask/recall",
+      "status": "verified",
+      "detail": "'0.6314995681615223' found in outputs/Blueberry-Branch-Segmentation/results/fruit/video_folds.json"
+    },
+    {
+      "value": "0.32113220745195203",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/video_folds.json",
+      "metric": "macro/baseline_mask/small_recall",
+      "status": "verified",
+      "detail": "'0.32113220745195203' found in outputs/Blueberry-Branch-Segmentation/results/fruit/video_folds.json"
+    },
+    {
+      "value": "0.7016117859632556",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/video_folds.json",
+      "metric": "macro/baseline_mask/f1",
+      "status": "verified",
+      "detail": "'0.7016117859632556' found in outputs/Blueberry-Branch-Segmentation/results/fruit/video_folds.json"
+    },
+    {
+      "value": "0.6713960958555136",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/video_folds.json",
+      "metric": "macro/p2_box/precision",
+      "status": "verified",
+      "detail": "'0.6713960958555136' found in outputs/Blueberry-Branch-Segmentation/results/fruit/video_folds.json"
+    },
+    {
+      "value": "0.712808117816811",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/video_folds.json",
+      "metric": "macro/p2_box/recall",
+      "status": "verified",
+      "detail": "'0.712808117816811' found in outputs/Blueberry-Branch-Segmentation/results/fruit/video_folds.json"
+    },
+    {
+      "value": "0.44292189239788776",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/video_folds.json",
+      "metric": "macro/p2_box/small_recall",
+      "status": "verified",
+      "detail": "'0.44292189239788776' found in outputs/Blueberry-Branch-Segmentation/results/fruit/video_folds.json"
+    },
+    {
+      "value": "0.6836798143546723",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/video_folds.json",
+      "metric": "macro/p2_box/f1",
+      "status": "verified",
+      "detail": "'0.6836798143546723' found in outputs/Blueberry-Branch-Segmentation/results/fruit/video_folds.json"
+    },
+    {
+      "value": "0.7259866613693932",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/video_folds.json",
+      "metric": "macro/p2_mask/precision",
+      "status": "verified",
+      "detail": "'0.7259866613693932' found in outputs/Blueberry-Branch-Segmentation/results/fruit/video_folds.json"
+    },
+    {
+      "value": "0.711641259991888",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/video_folds.json",
+      "metric": "macro/p2_mask/recall",
+      "status": "verified",
+      "detail": "'0.711641259991888' found in outputs/Blueberry-Branch-Segmentation/results/fruit/video_folds.json"
+    },
+    {
+      "value": "0.44270307401714376",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/video_folds.json",
+      "metric": "macro/p2_mask/small_recall",
+      "status": "verified",
+      "detail": "'0.44270307401714376' found in outputs/Blueberry-Branch-Segmentation/results/fruit/video_folds.json"
+    },
+    {
+      "value": "0.7113657921781683",
+      "source": "outputs/Blueberry-Branch-Segmentation/results/fruit/video_folds.json",
+      "metric": "macro/p2_mask/f1",
+      "status": "verified",
+      "detail": "'0.7113657921781683' found in outputs/Blueberry-Branch-Segmentation/results/fruit/video_folds.json"
+    }
+  ],
+  "summary": {
+    "verified": 40
+  }
+}

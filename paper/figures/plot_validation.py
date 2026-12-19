@@ -11,7 +11,7 @@ unet = json.loads((results / "final/unet_01/validation.json").read_text())
 budgets = (1, 3, 5, 10)
 width, height = 244, 156
 fig = canvas.Canvas(str(here / "validation_recall.pdf"), pagesize=(width, height))
-ink = colors.HexColor("#243645")
+ink = colors.HexColor("#233F54")
 
 def x(q):
     return 33 + 19.8 * q
@@ -51,8 +51,8 @@ def curve(values, color, legend, legend_y, dash=None):
     fig.setFillColor(ink)
     fig.drawString(59, legend_y, legend)
 
-curve([unet["guided_unet"]["annotated_recall_at_percent"][str(q)] for q in budgets], "#147d79", "Guided U-Net + area", 143)
-curve([baseline["guided_area"][f"recall_top{q}"] for q in budgets], "#285c99", "Guided DeepLabV3 + area", 132)
-curve([baseline["rgb"][f"recall_top{q}"] for q in budgets], "#9c5932", "Initial RGB DeepLabV3", 121)
-curve([q / 100 for q in budgets], "#686f75", "Random expectation", 110, [3, 2])
+curve([unet["guided_unet"]["annotated_recall_at_percent"][str(q)] for q in budgets], "#51877F", "Guided U-Net + area", 143)
+curve([baseline["guided_area"][f"recall_top{q}"] for q in budgets], "#557E9D", "Guided DeepLabV3 + area", 132)
+curve([baseline["rgb"][f"recall_top{q}"] for q in budgets], "#77829F", "Initial RGB DeepLabV3", 121)
+curve([q / 100 for q in budgets], "#647D8E", "Random expectation", 110, [3, 2])
 fig.save()

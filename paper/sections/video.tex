@@ -1,0 +1,42 @@
+\subsection{Video-level robustness}
+We rotated the five recordings through the test role. For each test video we reserved the next video in a fixed cycle for validation and trained on the other three. The order of recordings by acquisition identifier was 170219, 132243, 165226, 164853 and 121826. We reused the seed-42 models for the original split. All other folds started from the same public backbone and neck weights, with seed 42 and ten epochs per architecture. The small-fruit area cutoff was recomputed from each training split. Each recording receives equal weight in the reported mean, despite having between 24 and 157 frames. The standard deviation describes variation across recordings with overlapping training sets.
+
+\begin{table}[t]
+\centering\small
+\caption{Five-fold greenhouse results at confidence 0.25. P, R and SR denote precision, recall and small-fruit recall. The final column gives mean and sample standard deviation across test videos. All entries are percentages.}
+\label{tab:five}
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Model / NMS & P & R & SR & F1\\
+\midrule
+Base / box & 78.22 & 63.17 & 32.11 & $69.18\pm7.66$\\
+Base / mask & 80.61 & 63.15 & 32.11 & $70.16\pm8.24$\\
+P2 / box & 67.14 & 71.28 & 44.29 & $68.37\pm4.39$\\
+P2 / mask & 72.60 & 71.16 & 44.27 & $71.14\pm4.62$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+At fixed confidence, mask suppression improved P2 F1 on all five recordings (Table~\ref{tab:five}). P2 with mask suppression outperformed the box baseline on four recordings. On recording 121826, the smallest split with 117 annotated instances, F1 fell from 78.48\% to 75.10\%. Only 11 small instances were present on that split. The limited sample makes its small-fruit recall sensitive to individual errors. The baseline with mask suppression achieved the highest mean precision. Which setting is preferable depends on the cost of checking extra fruit candidates relative to missing fruit.
+\paragraph{Exploratory late fusion.}
+We match the two models' candidate masks one-to-one at mask IoU 0.50 after per-model box suppression at 0.70 and a confidence floor of 0.15. For a pair, let $a$ denote the mean predicted mask area on the 640 grid and $q$ the training-set lower quartile of fruit area. The baseline receives weight $w=a/(a+q)$ and P2 receives $1-w$. The fused score is $w s_b+(1-w)s_p$ and the mask with the larger weighted contribution supplies the geometry. Singletons use their own area and a zero contribution for the missing model. The equal-weight control sets $w=0.5$. A third variant multiplies paired scores by $(1+\mathrm{IoU})/2$. Fused masks undergo greedy mask suppression at 0.70. Each method, including each single-model control, selects a confidence cutoff on its fold's validation video by maximizing F1 from 0.15 to 0.55 in increments of 0.05. Precision breaks ties. This exploratory comparison follows inspection of earlier fold results and requires two inference passes per image.
+
+\begin{table}[t]
+\centering\small
+\caption{Validation-selected thresholds. Macro means across the five test videos and sample SD for F1, in percent. Single-model controls use box NMS. Fusion also uses mask suppression, so equal weighting is the control for the weighting rule.}
+\label{tab:fusion}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Method & P & R & SR & F1\\
+\midrule
+Baseline & 72.64 & 68.64 & 38.53 & $69.70\pm4.40$\\
+P2 & 70.45 & 67.28 & 41.32 & $66.82\pm4.50$\\
+Equal & 78.26 & 69.90 & 43.06 & $72.90\pm5.05$\\
+Scale & 78.92 & 68.37 & 42.29 & $72.21\pm5.47$\\
+Scale + agreement & 77.51 & 69.66 & 45.12 & $72.53\pm4.84$\\
+\bottomrule
+\end{tabular}
+\end{table}
+Equal fusion improved F1 over the validation-tuned baseline on each video. Scale weighting raised precision by 0.66 points over equal fusion but reduced F1. Agreement weighting reached the highest small-fruit recall in Table~\ref{tab:fusion}, with lower F1 than equal fusion. These trade-offs do not establish a general advantage for the more complex weighting rules.

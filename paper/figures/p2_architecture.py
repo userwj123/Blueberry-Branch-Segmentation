@@ -5,10 +5,10 @@ from reportlab.lib.colors import HexColor
 
 out = Path(__file__).resolve().with_name("p2_architecture.pdf")
 c = canvas.Canvas(str(out), pagesize=(250, 119))
-ink, added = HexColor("#23384c"), HexColor("#0d746b")
+ink, added = HexColor("#233F54"), HexColor("#51877F")
 
 def node(x, y, w, label, highlight=False):
-    c.setFillColor(HexColor("#e1f4ef" if highlight else "#eef3f8"))
+    c.setFillColor(HexColor("#E9F3F0" if highlight else "#EAF1F8"))
     c.setStrokeColor(added if highlight else HexColor("#a5b5c4"))
     c.roundRect(x, y, w, 18, 3, stroke=1, fill=1)
     c.setFillColor(ink)

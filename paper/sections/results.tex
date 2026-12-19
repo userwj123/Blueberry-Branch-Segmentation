@@ -1,4 +1,4 @@
-\section{Results}
+\section{Branch Results}
 \input{sections/tables}
 \begin{figure}[t]
 \centering
@@ -18,3 +18,8 @@ Table~\ref{tab:seeds} reports three paired width-640 runs. Guided input raises t
 
 \paragraph{Architecture control.}
 The compact U-Net ranks marked branch pixels higher than the DeepLabV3 configurations we tested. At a 5\% budget on the held-out video, its RGB and guided variants reach 32.69\% and 32.82\% (Table~\ref{tab:unet}). The small difference in this pair provides limited support for an additional fruit-guidance benefit. Both variants yield empty binary masks at 0.5 on validation and test. Under this protocol, their ranking advantage does not carry over to thresholded segmentation.
+
+\paragraph{Can fruit annotations set the area budget?}
+On the original split we paired fixed and adaptive U-Net runs for 20 epochs at seeds 42--44. Fruit annotations provided training features only: log-transformed count and mask area (each offset by one) and normalized spatial spread. For each training recording, a ridge regression on the other two training videos estimated log annotated branch fraction. Centering the estimates, applying a hyperbolic tangent and centering again gave a bounded adjustment scaled by 0.0075. The prior ranged from 2.28\% to 3.39\%, with mean 3\%. The rank correlation with annotated area was 0.292 on 213 frames.
+
+The final model tensors were identical within each seed pair. Both settings averaged 28.70\% at $R_5$ and 44.23\% at $R_{10}$ on the test recording. The hinge penalty in Eq.~(1) has identical gradients for two limits whenever the mean prediction lies on the same side of both. The observed equivalence is consistent with this mechanism. This separate local replication measures the paired effect within its own training environment.
