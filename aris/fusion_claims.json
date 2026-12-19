@@ -1,0 +1,102 @@
+[
+  {
+    "value": 0.7263811614972684,
+    "source": "results/fruit/fusion.json",
+    "metric": "macro/baseline/precision"
+  },
+  {
+    "value": 0.68639940451705,
+    "source": "results/fruit/fusion.json",
+    "metric": "macro/baseline/recall"
+  },
+  {
+    "value": 0.3853001154424909,
+    "source": "results/fruit/fusion.json",
+    "metric": "macro/baseline/small_recall"
+  },
+  {
+    "value": 0.6969871457340766,
+    "source": "results/fruit/fusion.json",
+    "metric": "macro/baseline/f1"
+  },
+  {
+    "value": 0.7044682662161361,
+    "source": "results/fruit/fusion.json",
+    "metric": "macro/p2/precision"
+  },
+  {
+    "value": 0.6727664035491021,
+    "source": "results/fruit/fusion.json",
+    "metric": "macro/p2/recall"
+  },
+  {
+    "value": 0.4131869193032457,
+    "source": "results/fruit/fusion.json",
+    "metric": "macro/p2/small_recall"
+  },
+  {
+    "value": 0.6682272813437871,
+    "source": "results/fruit/fusion.json",
+    "metric": "macro/p2/f1"
+  },
+  {
+    "value": 0.7826245254293065,
+    "source": "results/fruit/fusion.json",
+    "metric": "macro/equal/precision"
+  },
+  {
+    "value": 0.6989568981385584,
+    "source": "results/fruit/fusion.json",
+    "metric": "macro/equal/recall"
+  },
+  {
+    "value": 0.43060013558971,
+    "source": "results/fruit/fusion.json",
+    "metric": "macro/equal/small_recall"
+  },
+  {
+    "value": 0.728990077971018,
+    "source": "results/fruit/fusion.json",
+    "metric": "macro/equal/f1"
+  },
+  {
+    "value": 0.7891646913287177,
+    "source": "results/fruit/fusion.json",
+    "metric": "macro/scale/precision"
+  },
+  {
+    "value": 0.6837117213287773,
+    "source": "results/fruit/fusion.json",
+    "metric": "macro/scale/recall"
+  },
+  {
+    "value": 0.4229408523732392,
+    "source": "results/fruit/fusion.json",
+    "metric": "macro/scale/small_recall"
+  },
+  {
+    "value": 0.7221430621466121,
+    "source": "results/fruit/fusion.json",
+    "metric": "macro/scale/f1"
+  },
+  {
+    "value": 0.7751246864865879,
+    "source": "results/fruit/fusion.json",
+    "metric": "macro/scale_agreement/precision"
+  },
+  {
+    "value": 0.6966113446505688,
+    "source": "results/fruit/fusion.json",
+    "metric": "macro/scale_agreement/recall"
+  },
+  {
+    "value": 0.4512121171396164,
+    "source": "results/fruit/fusion.json",
+    "metric": "macro/scale_agreement/small_recall"
+  },
+  {
+    "value": 0.7253201640685246,
+    "source": "results/fruit/fusion.json",
+    "metric": "macro/scale_agreement/f1"
+  }
+]
