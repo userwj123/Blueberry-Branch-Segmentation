@@ -1,8 +1,5 @@
-from pathlib import Path
-p=Path('train_pair.py')
-s=p.read_text().replace('    os.link(src,img)','    if not img.exists(): os.link(src,img)').replace("for name in ('baseline','p2'):","for name in ('p2',):").replace("name=name,max_det=500","name='p2_fixed',max_det=500").replace("root/'runs'/name/'weights/last.pt'","root/'runs'/'p2_fixed'/'weights/last.pt'")
-anchor='root=Path.cwd()'
-patch="""from ultralytics.models.yolo.segment.val import SegmentationValidator
+"""Align P2 mask validation with the baseline grid in Ultralytics 8.4.171."""
+from ultralytics.models.yolo.segment.val import SegmentationValidator
 from ultralytics.utils import ops
 from torch.nn import functional as F
 
@@ -27,5 +24,3 @@ def postprocess(self, raw):
 
 SegmentationValidator.preprocess = preprocess
 SegmentationValidator.postprocess = postprocess
-"""
-Path('train_p2_fixed.py').write_text(s.replace(anchor,patch+'\n'+anchor))

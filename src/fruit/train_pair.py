@@ -5,9 +5,8 @@ import copy,json,time,sys,yaml,cv2,numpy as np,torch
 from ultralytics import YOLO
 from ultralytics.utils.torch_utils import init_seeds
 root=Path.cwd()
-source=root.parent/'branch_course_20261216'
-previous=root.parent/'fruit_pair_1218_7nj6b6'
-sys.path.insert(0,str(previous))
+source = Path(os.environ['GREENHOUSE_ROOT']).resolve()
+previous = Path(os.environ['FRUIT_CHECKPOINT_DIR']).resolve()
 from evaluate import matches,mask_iou
 torch.set_num_threads(4)
 records=json.loads((source/'manifest_portable.json').read_text())
@@ -26,7 +25,11 @@ for r in records:
     img=root/'images'/split/src.name
     lab=root/'labels'/split/(src.stem+'.txt')
     img.parent.mkdir(parents=True,exist_ok=True);lab.parent.mkdir(parents=True,exist_ok=True)
-    os.link(src,img)
+    if img.exists():
+        if not img.samefile(src):
+            raise FileExistsError(img)
+    else:
+        os.link(src,img)
     lines=[line.split() for line in (source/'data'/r['label']).read_text(encoding='utf-8-sig').splitlines() if line.strip()]
     fruit=[' '.join(['0']+line[1:]) for line in lines if line[0]=='1']
     assert len(fruit)==r['fruits']
@@ -38,6 +41,8 @@ data=root/'fruit.yaml'
 data.write_text(yaml.safe_dump(dict(path=str(root),train='images/train',val='images/val',test='images/test',names={0:'blueberry'})))
 base=YOLO(previous/'640.pt')
 for name in ('baseline','p2'):
+    if name == 'p2':
+        import p2_validation
     init_seeds(42)
     cfg=copy.deepcopy(base.model.yaml)
     if name=='p2':
@@ -52,7 +57,7 @@ for name in ('baseline','p2'):
     model.save(root/(name+'_init.pt'))
     model=YOLO(root/(name+'_init.pt'))
     model.train(data=str(data),epochs=5,imgsz=640,batch=2,device='cpu',workers=0,seed=42,optimizer='AdamW',lr0=.001,amp=False,mosaic=0,mixup=0,copy_paste=0,mask_ratio=2,overlap_mask=False,plots=False,project=str(root/'runs'),name=name,max_det=500)
-    model=YOLO(root/'runs'/name/'weights/last.pt')
+    model=YOLO(Path(model.trainer.save_dir)/'weights/last.pt')
     tp=fp=fn=small=hit=0
     for img in sorted((root/'images/test').glob('*')):
         res=model.predict(img,device='cpu',imgsz=640,conf=.25,iou=.7,max_det=500,retina_masks=True,verbose=False)[0]
